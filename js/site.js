@@ -15,7 +15,7 @@
                 .replace(/'/g, '&#39;');
         },
         fetchJSON: function (path) {
-            return fetch(path).then(function (res) {
+            return fetch(path, { cache: 'no-cache' }).then(function (res) {
                 if (!res.ok) throw new Error('Failed to load ' + path);
                 return res.json();
             });
