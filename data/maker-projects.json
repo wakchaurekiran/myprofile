@@ -7,7 +7,7 @@
       "category": "IoT & Physical AI",
       "status": "Experimental Prototype (IIT Delhi FDP 2.0, Dec 2026)",
       "sourceUrl": "https://wakchaurekiran.github.io/iit-delhi-fdp2-docs/",
-      "image": "DT_1.png",
+      "image": "",
       "limitations": "Developed during the 5–11 December 2026 IIT Delhi Makerspace FDP 2.0 sprint; requires extended multi-cultivar field calibration before commercial deployment.",
       "story": {
         "problem": "Smallholder farmers and local markets lack affordable, non-destructive tools to rapidly assess fruit quality and ripeness.",
@@ -51,7 +51,7 @@
       "category": "Robotics",
       "status": "Completed & Published",
       "sourceUrl": "https://scholar.google.com/citations?hl=en&user=DdO3ybQAAAAJ&view_op=list_works&sortby=pubdate",
-      "image": "Professional - Mechanical Design.png",
+      "image": "",
       "limitations": "Validated on smooth indoor floors; rough terrain introduces roller slip.",
       "story": {
         "problem": "Conventional wheeled vehicles struggle to maneuver laterally in tight industrial aisles and parking spaces.",
@@ -73,7 +73,7 @@
       "category": "Robotics",
       "status": "Completed Academic Prototype (2008–2009)",
       "sourceUrl": "",
-      "image": "Associate - Mechanical Design.png",
+      "image": "",
       "limitations": "Proof-of-concept remote-controlled prototype; closed-loop speed control identified as future scope.",
       "story": {
         "problem": "Protect sensitive drive electronics inside an enclosed shell capable of rolling omni-environmentally.",
@@ -95,7 +95,7 @@
       "category": "Biomedical & IoT",
       "status": "Proof-of-Concept Completed & Published (IEEE ICCAKM 2023)",
       "sourceUrl": "https://doi.org/10.1109/ICCAKM58659.2023.10449544",
-      "image": "ASSOCIATE - ADDITIVE MANUFACTURING.png",
+      "image": "",
       "limitations": "Research proof-of-concept; requires clinical trials and medical regulatory certification for patient use.",
       "story": {
         "problem": "Commercial myoelectric prosthetics remain financially out of reach for rural upper-limb amputees.",
@@ -117,7 +117,7 @@
       "category": "Digital Fabrication",
       "status": "Completed Hardware Builds",
       "sourceUrl": "",
-      "image": "design_thinker.jpg",
+      "image": "",
       "limitations": "Bench/institution-built prototypes documented in resume_9_3.pdf.",
       "story": {
         "problem": "Provide accessible in-house rapid prototyping hardware alongside pandemic & posture healthcare prototypes.",

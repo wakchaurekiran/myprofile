@@ -71,10 +71,13 @@
         function draw(cat) {
             const list = cat === 'all' ? projects : projects.filter(function (p) { return p.category === cat; });
             grid.innerHTML = list.map(function (p) {
+                const imgBlock = p.image
+                    ? '<div style="height:130px;background:var(--bg-muted);border-radius:0.5rem;display:flex;align-items:center;justify-content:center;padding:0.75rem;margin-bottom:1rem;border:1px solid var(--border-light);">' +
+                      '<img src="' + e(p.image) + '" alt="' + e(p.title) + '" loading="lazy" style="max-height:100%;max-width:100%;object-fit:contain;">' +
+                      '</div>'
+                    : '';
                 return '<article class="card card-accent-top">' +
-                    '<div style="height:150px;background:var(--bg-muted);border-radius:0.5rem;display:flex;align-items:center;justify-content:center;padding:0.75rem;margin-bottom:1rem;border:1px solid var(--border-light);">' +
-                    '<img src="' + e(p.image) + '" alt="' + e(p.title) + '" loading="lazy" style="max-height:100%;max-width:100%;object-fit:contain;">' +
-                    '</div>' +
+                    imgBlock +
                     '<div class="meta-row">' +
                     '<span class="badge">' + e(p.category) + '</span>' +
                     '<span class="badge badge-gold">' + e(p.status) + '</span>' +
