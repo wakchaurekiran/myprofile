@@ -41,45 +41,6 @@
       "evidence": "Verified certification records and competition outcomes."
     },
     {
-      "id": "inst-metrology",
-      "title": "Metrology and Quality Control Laboratory",
-      "status": "Operational",
-      "timeline": "Ongoing",
-      "objective": "Provide precision dimensional inspection, GD&T verification, and quality control training.",
-      "need": "Ensure fabricated prototypes and industrial components meet manufacturing tolerances.",
-      "role": "Faculty & Institutional Lab Coordinator.",
-      "infrastructure": "Precision measuring instruments, surface & angular metrology setups.",
-      "collaborators": "Department of Mechanical Engineering, Sanjivani University",
-      "outcomes": "Supports UG laboratory experiments and consultancy validation.",
-      "evidence": "Departmental curriculum integration."
-    },
-    {
-      "id": "inst-material-testing",
-      "title": "Material Testing Laboratory",
-      "status": "Operational",
-      "timeline": "Ongoing",
-      "objective": "Enable tensile, hardness, and microstructural evaluation of welded and additively manufactured alloys.",
-      "need": "Support sponsored research and Ph.D./UG material characterization studies.",
-      "role": "Researcher & Lab Mentor (FSW, WAAM, Aluminium & Magnesium Alloys).",
-      "infrastructure": "Mechanical testing rigs, optical microscopy, specimen preparation.",
-      "collaborators": "Sanjivani University, External Research Centres",
-      "outcomes": "Directly supported 2018–2026 peer-reviewed FSW and WAAM publications.",
-      "evidence": "Published journal papers (Metals, JMRT, Materials Physics and Mechanics)."
-    },
-    {
-      "id": "inst-workshop",
-      "title": "Engineering Workshop",
-      "status": "Operational",
-      "timeline": "Ongoing",
-      "objective": "Train first-year and senior engineering cohorts in foundational machining, welding, fitting, and fabrication.",
-      "need": "Ground all engineering branches in safe physical manufacturing practices.",
-      "role": "Project & Workshop Modernization Lead.",
-      "infrastructure": "Conventional & CNC machining, welding, sheet metal, and fabrication bays.",
-      "collaborators": "Sanjivani University",
-      "outcomes": "Core training ground for student hardware prototypes and competition builds.",
-      "evidence": "Institutional workshop curriculum."
-    },
-    {
       "id": "inst-arvr",
       "title": "AR / VR Centre of Excellence",
       "status": "Under Development",
@@ -91,19 +52,6 @@
       "collaborators": "Internal Computing & Mechanical Faculties",
       "outcomes": "Early research output published (IET CP920 2025 AR Digital Twin paper); full centre buildout underway.",
       "evidence": "2025 IET publication; lab commissioning records pending."
-    },
-    {
-      "id": "inst-robotics",
-      "title": "Advanced Robotics Laboratory",
-      "status": "Under Development",
-      "timeline": "2025 – 2026",
-      "objective": "Consolidate autonomous mobile robotics, embedded control, and physical AI prototyping facilities.",
-      "need": "Scale university capability for e-Yantra, DRUSE, and Physical AI competitions.",
-      "role": "Director – Projects & Robotics Mentor.",
-      "infrastructure": "Mobile robot platforms, actuators, sensors, ROS/embedded controllers.",
-      "collaborators": "Interdisciplinary Student & Faculty Teams",
-      "outcomes": "Builds on e-Yantra 2020 First Prize, Mecanum/Spherical robot projects, and TiH Physical AI i-Hack 2026 win.",
-      "evidence": "Project records and competition outcomes; lab inventory pending upload."
     },
     {
       "id": "inst-drone-rpto",
@@ -178,7 +126,7 @@
       "objective": "Deliver applied FEA, CFD, casting simulation, eddy-current fault detection, and smart system prototypes for industry.",
       "need": "Solve real SME and manufacturing plant defects while giving students live industrial exposure.",
       "role": "Principal Consultant & Project Director.",
-      "infrastructure": "ANSYS FEA/CFD, CAD, Tinkerers' Lab & Workshop prototyping.",
+      "infrastructure": "ANSYS FEA/CFD, CAD & Tinkerers' Lab prototyping.",
       "collaborators": "IDC IIT Bombay, Neco Steel Raipur, Syscort Technologies Aurangabad, Pragati Pattern Works, Shree Pressings",
       "outcomes": "Completed 8+ industry/sponsored consultancy projects plus ₹1.65L Tinkerers' Lab consultancy (2026).",
       "evidence": "Verified consultancy table in resume_9_3.pdf; 2026 Tinkerers' Lab figure reported."

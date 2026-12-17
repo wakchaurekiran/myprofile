@@ -5,7 +5,7 @@
 ### Added
 - Centralized JSON content layer under `data/` (`profile.json`, `leadership.json`, `institutional-projects.json`, `impact-metrics.json`, `publications.json`, `patents.json`, `student-achievements.json`, `awards.json`, `courses.json`, `digital-platforms.json`, `maker-projects.json`, `collaborations.json`).
 - Dedicated multipage academic & innovation sections:
-  - `leadership.html` + `js/leadership.js`: 8 current leadership roles, 14 institutional labs with explicit status badges (`Operational`, `Under Development`, `Proposed`, `Under Discussion`), Innovation Ecosystem timeline, and Chart.js Impact Dashboard.
+  - `leadership.html` + `js/leadership.js`: 8 current leadership roles, 10 institutional labs with explicit status badges (`Operational`, `Under Development`, `Proposed`, `Under Discussion`), Innovation Ecosystem timeline, and Chart.js Impact Dashboard.
   - `research.html` + `js/research.js`: 21 Google Scholar works with domain/year/type filtering, APA Copy Citation & BibTeX export, legally classified IP (`Published / Examined Patent Application` vs `Registered Industrial Design`), and searchable Student Success Stories.
   - `learning-hub.html` + `js/learning-hub.js`: Dr. Kiran's Engineering Learning Hub (12 courses, local `localStorage` review tracking, Beam Bending quick simulator) and Digital Applications & EdTech Portfolio (`KineLab`, `COIL`, `IIT Delhi FDP 2.0`, `Design Thinking Workbench`).
   - `portfolio.html` + `js/portfolio.js`: Engineering & Maker 11-stage stories, Awards & FDP timeline, interactive Leaflet Global Engagement map, Unnat Bharat Abhiyan & UNICEF SDG community impact, and Insights infrastructure.

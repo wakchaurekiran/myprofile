@@ -68,7 +68,7 @@
             '        <ul class="dropdown-menu">' +
             '          <li><a href="index.html#about"><i class="fas fa-user"></i> About &amp; Philosophy</a></li>' +
             '          <li><a href="leadership.html#roles"><i class="fas fa-sitemap"></i> Academic Leadership</a></li>' +
-            '          <li><a href="leadership.html#labs"><i class="fas fa-flask"></i> Institutional Labs (14)</a></li>' +
+            '          <li><a href="leadership.html#labs"><i class="fas fa-flask"></i> Institutional Labs (10)</a></li>' +
             '          <li><a href="leadership.html#innovation"><i class="fas fa-rocket"></i> Innovation Ecosystem</a></li>' +
             '          <li><a href="leadership.html#impact"><i class="fas fa-chart-bar"></i> Impact Dashboard</a></li>' +
             '        </ul>' +
