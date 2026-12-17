@@ -156,6 +156,8 @@
 
         setupFilterGroup('#skill-filters', '.skill-item');
         setupFilterGroup('#achievement-filters', '.achievement-card');
+        setupFilterGroup('#cert-filters', '.cert-item-card');
+        setupFilterGroup('#patent-filters', '.patent-card');
 
         /* ================= STUDY MATERIAL SEARCH & FILTER ================= */
         const noteSearch = document.getElementById('notes-search');
