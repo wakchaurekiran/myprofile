@@ -250,6 +250,95 @@
     { "date": "Jul 2020", "category": "AI, IoT & Sustainability", "title": "Introduction to Internet of Things (Grade S)", "issuer": "Stanford Engineering Center", "credentialId": "X509251" },
     { "date": "Jul 2019", "category": "CAD & Manufacturing", "title": "CSWP – Mechanical Design", "issuer": "Dassault Systèmes", "credentialId": "C-GNT4DK73WU", "badge": "Professional - Mechanical Design.png" },
     { "date": "Jul 2019", "category": "CAD & Manufacturing", "title": "CSWA – Mechanical Design & Additive Manufacturing", "issuer": "Dassault Systèmes", "credentialId": "C-ARFVKETGZX", "badge": "Associate - Mechanical Design.png" },
-    { "date": "Verified CV", "category": "CAD & Manufacturing", "title": "NPTEL Elite+Gold (R Software), Python, Kinematics, Joining & Gear Cutting", "issuer": "NPTEL / IIT Ropar ATAL / CIRTL Cornell", "credentialId": "Multiple Verified Certificates" }
-  ]
+    { "date": "Jul–Dec 2019", "category": "AI, IoT & Sustainability", "title": "Introduction to R Software (90.0% • Elite + Gold)", "issuer": "NPTEL (noc19-ma33)", "credentialId": "Course Certificate" },
+    { "date": "Jan–Apr 2019", "category": "CAD & Manufacturing", "title": "Kinematics of Mechanisms and Machines (67.0% • Elite)", "issuer": "NPTEL (noc19-me29)", "credentialId": "Course Certificate" },
+    { "date": "Jul–Dec 2017", "category": "CAD & Manufacturing", "title": "Spur and Helical Gear Cutting (80.0% • Elite)", "issuer": "NPTEL (noc17-mm15)", "credentialId": "Course Certificate" },
+    { "date": "Jan–Apr 2017", "category": "CAD & Manufacturing", "title": "Joining Technologies for Metals (62.0% • Elite)", "issuer": "NPTEL (noc17-me09)", "credentialId": "Course Certificate" },
+    { "date": "Verified CV", "category": "CAD & Manufacturing", "title": "Python for Data Science (NPTEL Elite), 3D Printing & Design (ATAL IIT Ropar), CIRTL Evidence-Based Teaching", "issuer": "NPTEL / IIT Ropar / Cornell CIRTL", "credentialId": "Verified CV Certificates" }
+  ],
+  "nptelPortal": {
+    "lastVerified": "2026-12-17",
+    "summary": "10 verified NPTEL certificates (7 Course Certificates + 3 AICTE-NPTEL FDP Certificates) across 7 passed courses on beta.nptel.ac.in, plus 7 active/recent 2026 course enrollments.",
+    "passedCourses": [
+      {
+        "code": "noc25-de07",
+        "title": "Understanding Incubation and Entrepreneurship",
+        "semester": "Jan–Apr 2025",
+        "score": "93.0%",
+        "breakdown": "Assignment: 22.50/25 · Exam: 70.41/75",
+        "medal": "Elite + Gold",
+        "hasFdp": true,
+        "certificates": ["Course Certificate", "FDP Certificate"]
+      },
+      {
+        "code": "noc23-me112",
+        "title": "Fundamentals of Additive Manufacturing Technologies",
+        "semester": "Jul–Dec 2023",
+        "score": "77.0%",
+        "breakdown": "Assignment: 24.69/25 · Exam: 52.20/75",
+        "medal": "Elite + Silver",
+        "hasFdp": true,
+        "certificates": ["Course Certificate", "FDP Certificate"]
+      },
+      {
+        "code": "noc23-de20",
+        "title": "Design, Technology and Innovation",
+        "semester": "Jul–Dec 2023",
+        "score": "77.0%",
+        "breakdown": "Assignment: 18.13/25 · Exam: 58.85/75",
+        "medal": "Elite + Silver",
+        "hasFdp": true,
+        "certificates": ["Course Certificate", "FDP Certificate"]
+      },
+      {
+        "code": "noc19-ma33",
+        "title": "Introduction to R Software",
+        "semester": "Jul–Dec 2019",
+        "score": "90.0%",
+        "breakdown": "Assignment: 23.54/25 · Exam: 66.75/75",
+        "medal": "Elite + Gold",
+        "hasFdp": false,
+        "certificates": ["Course Certificate"]
+      },
+      {
+        "code": "noc19-me29",
+        "title": "Kinematics of Mechanisms and Machines",
+        "semester": "Jan–Apr 2019",
+        "score": "67.0%",
+        "breakdown": "Assignment: 19.17/25 · Exam: 48.00/75",
+        "medal": "Elite",
+        "hasFdp": false,
+        "certificates": ["Course Certificate"]
+      },
+      {
+        "code": "noc17-mm15",
+        "title": "Spur and Helical Gear Cutting",
+        "semester": "Jul–Dec 2017",
+        "score": "80.0%",
+        "breakdown": "Assignment: 18.25/25 · Exam: 61.50/75",
+        "medal": "Elite",
+        "hasFdp": false,
+        "certificates": ["Course Certificate"]
+      },
+      {
+        "code": "noc17-me09",
+        "title": "Joining Technologies for Metals",
+        "semester": "Jan–Apr 2017",
+        "score": "62.0%",
+        "breakdown": "Proctored Exam: 66.00/75",
+        "medal": "Elite",
+        "hasFdp": false,
+        "certificates": ["Course Certificate"]
+      }
+    ],
+    "enrolledCourses": [
+      { "code": "noc26-me130", "title": "Compliant Mechanisms: Principles and Design", "semester": "Jul–Dec 2026", "status": "Current Course · Enrolled" },
+      { "code": "noc26-cs01", "title": "Foundations of Deep Learning: Concepts and Applications", "semester": "Jan–Apr 2026", "status": "Enrolled (No Exam Certificate)" },
+      { "code": "noc26-cs89", "title": "Introduction to Quantum Computing: Quantum Algorithms and Qiskit", "semester": "Jan–Apr 2026", "status": "Enrolled (No Exam Certificate)" },
+      { "code": "noc26-me50", "title": "Collaborative Robots (COBOTS): Theory and Practice", "semester": "Jan–Apr 2026", "status": "Enrolled (No Exam Certificate)" },
+      { "code": "noc26-me08", "title": "Navigating the Latest Trends in Additive Manufacturing Landscape", "semester": "Jan–Apr 2026", "status": "Enrolled (No Exam Certificate)" },
+      { "code": "noc26-mg16", "title": "Quality Control and Improvement with MINITAB", "semester": "Jan–Apr 2026", "status": "Enrolled (No Exam Certificate)" },
+      { "code": "noc26-cs74", "title": "Introduction to Machine Learning", "semester": "Jan–Apr 2026", "status": "Enrolled (No Exam Certificate)" }
+    ]
+  }
 }

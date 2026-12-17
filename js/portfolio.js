@@ -12,6 +12,7 @@
             renderCredentials(res[1].credentialsSection || {});
             renderMakerProjects(res[0].projects || []);
             renderRecognitions(res[1]);
+            renderNptel(res[1].nptelPortal || {});
             renderGlobalMap(res[2].globalEngagement || []);
             renderCommunity(res[2].communityImpact || []);
             renderInsights(res[2].insights || {});
@@ -186,6 +187,66 @@
                 });
             });
         }
+    }
+
+    function renderNptel(nptel) {
+        const sumEl = document.getElementById('nptel-summary');
+        const gridEl = document.getElementById('nptel-grid');
+        const pills = document.querySelectorAll('#nptel-filters .filter-pill');
+        const e = window.PortfolioApp.escapeHtml;
+        if (!gridEl) return;
+
+        if (sumEl && nptel.summary) {
+            sumEl.textContent = nptel.summary + ' (Verified ' + (nptel.lastVerified || '') + ')';
+        }
+
+        const passed = nptel.passedCourses || [];
+        const enrolled = nptel.enrolledCourses || [];
+
+        function draw(mode) {
+            if (mode === 'enrolled') {
+                gridEl.innerHTML = enrolled.map(function (c) {
+                    return '<article class="card">' +
+                        '<div class="meta-row">' +
+                        '<span class="badge status-under-development">' + e(c.status) + '</span>' +
+                        '<span class="badge badge-neutral">' + e(c.semester) + '</span>' +
+                        '</div>' +
+                        '<h3>' + e(c.title) + '</h3>' +
+                        '<p style="font-size:0.84rem;color:var(--text-muted);">Course Code: <code>' + e(c.code) + '</code> &bull; NPTEL Continuing Education</p>' +
+                        '</article>';
+                }).join('');
+                return;
+            }
+
+            let list = passed;
+            if (mode === 'fdp') list = passed.filter(function (c) { return c.hasFdp; });
+            if (mode === 'gold') list = passed.filter(function (c) { return c.medal === 'Elite + Gold'; });
+
+            gridEl.innerHTML = list.map(function (c) {
+                const isGold = c.medal === 'Elite + Gold';
+                return '<article class="card ' + (isGold ? 'card-gold-top' : 'card-accent-top') + '">' +
+                    '<div class="meta-row">' +
+                    '<span class="badge ' + (isGold ? 'badge-gold' : 'status-completed') + '">' + e(c.medal) + ' &bull; ' + e(c.score) + '</span>' +
+                    '<span class="badge badge-neutral">' + e(c.semester) + '</span>' +
+                    '</div>' +
+                    '<h3>' + e(c.title) + '</h3>' +
+                    '<p style="font-size:0.85rem;"><strong>Course Code:</strong> <code>' + e(c.code) + '</code></p>' +
+                    '<p style="font-size:0.84rem;color:var(--text-muted);">' + e(c.breakdown) + '</p>' +
+                    '<div class="tag-list">' +
+                    c.certificates.map(function (t) { return '<span class="tag">' + e(t) + '</span>'; }).join('') +
+                    '</div>' +
+                    '</article>';
+            }).join('');
+        }
+
+        draw('certified');
+        pills.forEach(function (pill) {
+            pill.addEventListener('click', function () {
+                pills.forEach(function (p) { p.classList.remove('active'); });
+                pill.classList.add('active');
+                draw(pill.dataset.nptel || 'certified');
+            });
+        });
     }
 
     function renderGlobalMap(locations) {
