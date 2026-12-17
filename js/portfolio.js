@@ -9,6 +9,7 @@
             App.fetchJSON('data/awards.json'),
             App.fetchJSON('data/collaborations.json')
         ]).then(function (res) {
+            renderCredentials(res[1].credentialsSection || {});
             renderMakerProjects(res[0].projects || []);
             renderRecognitions(res[1]);
             renderGlobalMap(res[2].globalEngagement || []);
@@ -16,6 +17,50 @@
             renderInsights(res[2].insights || {});
         }).catch(console.error);
     });
+
+    function renderCredentials(cred) {
+        const featEl = document.getElementById('credentials-featured-grid');
+        const memEl = document.getElementById('credentials-memberships-grid');
+        const e = window.PortfolioApp.escapeHtml;
+
+        function cardHtml(item) {
+            const hasImg = Boolean(item.certificateImage);
+            return '<article class="card ' + (item.category === 'Award' || item.status ? 'card-gold-top' : 'card-accent-top') + '">' +
+                '<div class="meta-row">' +
+                '<span class="badge">' + e(item.category) + '</span>' +
+                (item.status ? '<span class="badge status-completed">' + e(item.status) + '</span>' : '') +
+                '</div>' +
+                '<h3>' + e(item.title) + '</h3>' +
+                '<p style="font-weight:600;color:var(--teal-700);font-size:0.88rem;margin-bottom:0.5rem;">' + e(item.institutionAndDate) + '</p>' +
+                '<p>' + e(item.description) + '</p>' +
+                (hasImg
+                    ? '<div style="margin-top:0.9rem;"><button type="button" class="btn btn-outline btn-sm view-cert-btn" data-src="' + e(item.certificateImage) + '" data-alt="' + e(item.certificateAlt || item.title) + '" data-title="' + e(item.title) + '"><i class="fas fa-eye" aria-hidden="true"></i> View Certificate</button></div>'
+                    : '') +
+                '</article>';
+        }
+
+        if (featEl) {
+            featEl.innerHTML = (cred.featuredEntries || []).map(cardHtml).join('');
+        }
+        if (memEl) {
+            memEl.innerHTML = (cred.professionalMemberships || []).map(cardHtml).join('');
+        }
+
+        document.querySelectorAll('.view-cert-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const src = btn.dataset.src;
+                const alt = btn.dataset.alt || btn.dataset.title;
+                const title = btn.dataset.title || 'Certificate';
+                window.PortfolioApp.openModal(
+                    title,
+                    '<figure style="text-align:center;">' +
+                    '<img src="' + e(src) + '" alt="' + e(alt) + '" style="max-width:100%;max-height:72vh;border-radius:0.5rem;border:1px solid var(--border-light);">' +
+                    '<figcaption style="margin-top:0.65rem;font-size:0.84rem;color:var(--text-muted);">' + e(alt) + '</figcaption>' +
+                    '</figure>'
+                );
+            });
+        });
+    }
 
     function renderMakerProjects(projects) {
         const grid = document.getElementById('maker-grid');

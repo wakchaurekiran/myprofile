@@ -1,5 +1,109 @@
 {
   "lastVerified": "2026-12-17",
+  "credentialsSection": {
+    "featuredEntries": [
+      {
+        "id": "cred-best-pres-2026",
+        "category": "Award",
+        "title": "Best Presentation Award — Lab to Market",
+        "institutionAndDate": "I-Hub Foundation for Cobotics (IHFC), Technology Innovation Hub of IIT Delhi · 24–26 June 2026",
+        "description": "Won the Best Presentation Award at the three-day Lab to Market residential programme in New Delhi, organised by IHFC with support from the U.S. Embassy, New Delhi.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-i-ncubate-2025",
+        "category": "Team selection",
+        "title": "Selected for DST–GDC I-NCUBATE — Cohort 05",
+        "institutionAndDate": "Department of Science and Technology (DST), Government of India, and GDC, IIT Madras · 2025",
+        "description": "My team was selected for a hybrid entrepreneurship boot camp focused on developing innovations into startups through stakeholder interviews, workshops and business mentoring. The cohort kicked off on 16 August 2025 with a four-day in-person workshop at IIT Madras, Chennai.",
+        "status": "Team Selected",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-lead-academics-2026",
+        "category": "Academic leadership",
+        "title": "LEAD Academics",
+        "institutionAndDate": "BITS Pilani · 23 March–12 September 2026",
+        "description": "Completed the Leadership in Education, Advocacy, and Policy Development programme for senior academic administrators.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-design-ps-2026",
+        "category": "Faculty development",
+        "title": "Design as Problem Solving",
+        "institutionAndDate": "IIT Delhi and Maker Bhavan Foundation · 5–11 December 2026",
+        "description": "Completed a seven-day immersive faculty development programme at the IIT Delhi Makerspace, focused on design thinking and hands-on prototyping.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-aakruti-2026",
+        "category": "Competition recognition",
+        "title": "AAKRUTI Innovation Competition — Certificate of Excellence",
+        "institutionAndDate": "Dassault Systèmes SOLIDWORKS · 2026",
+        "description": "Received a Certificate of Excellence for participation in the India Geo Finale of the AAKRUTI Innovation Competition 2026.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-lab-to-market-comp-2026",
+        "category": "Professional development",
+        "title": "Lab to Market — Certificate of Completion",
+        "institutionAndDate": "I-Hub Foundation for Cobotics (IHFC), Technology Innovation Hub of IIT Delhi · 24–26 June 2026",
+        "description": "Completed the three-day Lab to Market residential training programme in New Delhi, organised by IHFC with support from the U.S. Embassy, New Delhi.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-fsp-gian-2019",
+        "category": "Technical training",
+        "title": "Microstructural Evolution During Friction Stir Processing",
+        "institutionAndDate": "IIT Gandhinagar and Global Initiative of Academic Networks (GIAN) · 16–21 September 2019",
+        "description": "Participated in a six-day course on how material microstructures evolve during friction stir processing.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-cadcam-iitkgp-2018",
+        "category": "Technical training",
+        "title": "Advanced CAD–CAM Applications in CNC Machining",
+        "institutionAndDate": "IIT Kharagpur · 20–26 April 2018",
+        "description": "Completed a seven-day AICTE-QIP short-term course on advanced CAD–CAM applications in CNC machining.",
+        "status": "",
+        "certificateImage": "",
+        "certificateAlt": ""
+      }
+    ],
+    "professionalMemberships": [
+      {
+        "id": "cred-mem-amm-2022",
+        "category": "Professional membership",
+        "title": "Life Member — Association for Machines and Mechanisms",
+        "institutionAndDate": "Association for Machines and Mechanisms · 15 January 2022",
+        "description": "Admitted as a Life Member of the Association for Machines and Mechanisms.",
+        "certificateImage": "",
+        "certificateAlt": ""
+      },
+      {
+        "id": "cred-mem-iei-2018",
+        "category": "Professional membership",
+        "title": "Member — The Institution of Engineers (India)",
+        "institutionAndDate": "The Institution of Engineers (India) · 30 May 2018",
+        "description": "Granted membership in The Institution of Engineers (India).",
+        "certificateImage": "",
+        "certificateAlt": ""
+      }
+    ]
+  },
   "awards": [
     {
       "id": "aw-sw-fellow-2026",
@@ -13,7 +117,7 @@
     },
     {
       "id": "aw-ihfc-2026",
-      "date": "June 2026",
+      "date": "24–26 June 2026",
       "category": "Award",
       "title": "Best Presentation Award – Lab to Market Programme",
       "issuer": "IHFC (I-Hub Foundation for Cobotics, IIT Delhi) & U.S. Embassy, India",
@@ -74,10 +178,10 @@
     },
     {
       "id": "pd-bits-2026",
-      "date": "22–25 March 2026",
-      "title": "LEAD-Academics Leadership Programme",
+      "date": "23 March–12 September 2026",
+      "title": "LEAD Academics",
       "institution": "BITS Pilani",
-      "description": "Executive academic leadership programme focusing on institutional governance, research strategy, and higher-education innovation.",
+      "description": "Leadership in Education, Advocacy, and Policy Development programme for senior academic administrators.",
       "impact": "Informed institutional project coordination, IIC 8.0 governance, and honours curriculum proposals.",
       "sourceUrl": ""
     },

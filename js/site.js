@@ -93,12 +93,14 @@
             '      <li class="nav-item">' +
             '        <button type="button" class="dropdown-toggle" aria-expanded="false">Impact &amp; Global <i class="fas fa-chevron-down" aria-hidden="true"></i></button>' +
             '        <ul class="dropdown-menu">' +
+            '          <li><a href="portfolio.html#credentials"><i class="fas fa-medal"></i> Credentials &amp; Awards</a></li>' +
             '          <li><a href="portfolio.html#recognitions"><i class="fas fa-award"></i> Honours &amp; Recognitions</a></li>' +
             '          <li><a href="portfolio.html#global"><i class="fas fa-globe"></i> Global Engagement</a></li>' +
             '          <li><a href="portfolio.html#community"><i class="fas fa-hands-helping"></i> Community &amp; UBA</a></li>' +
             '          <li><a href="portfolio.html#insights"><i class="fas fa-pen-nib"></i> Insights &amp; Blog</a></li>' +
             '        </ul>' +
             '      </li>' +
+            '      <li class="nav-item"><a class="nav-link' + (page === 'portfolio.html' ? ' active' : '') + '" href="portfolio.html#credentials">Credentials</a></li>' +
             '      <li class="nav-item"><a class="nav-link" href="index.html#contacts">Contact</a></li>' +
             '    </ul>' +
             '    <div class="nav-actions">' +
