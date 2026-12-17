@@ -3,7 +3,7 @@
   "reportingNote": "Metrics are strictly separated into Personal Research/Certifications, Mentoring Outcomes, and Institutional Ecosystem Initiatives. Collective participation metrics are not double-counted across categories.",
   "personal": [
     { "label": "Academic Experience", "value": "15+", "numeric": 15, "unit": "Years (Since 2011)", "period": "2011–2026", "verified": true },
-    { "label": "Scholar Publications", "value": "21", "numeric": 21, "unit": "Indexed Works", "period": "As of Dec 2026", "verified": true },
+    { "label": "Scholar Publications", "value": "20", "numeric": 20, "unit": "Verified Works", "period": "As of Dec 2026", "verified": true },
     { "label": "Google Scholar Citations", "value": "198+", "numeric": 198, "unit": "Citations (h-index: 6)", "period": "As of Dec 2026", "verified": true },
     { "label": "Patents & Registered Designs", "value": "6", "numeric": 6, "unit": "Filed / Registered / Issued", "period": "2018–2024", "verified": true },
     { "label": "Global & MOOC Certifications", "value": "21+", "numeric": 21, "unit": "Verified Credentials", "period": "2017–2026", "verified": true }
@@ -30,7 +30,7 @@
     },
     "researchDomains": {
       "labels": ["Friction Stir Welding", "Wire Arc Additive Mfg", "Digital Twins / AR / IoT", "Robotics & Prosthetics", "Optimization & Casting"],
-      "values": [7, 4, 4, 3, 3]
+      "values": [7, 4, 4, 3, 2]
     }
   }
 }
