@@ -13,8 +13,6 @@
             renderCourses(res[0].courses || []);
             renderPlatforms(res[1].platforms || []);
         }).catch(console.error);
-
-        wireBeamSimulator();
     });
 
     function renderCourses(courses) {
@@ -129,35 +127,5 @@
                 '</div>' +
                 '</article>';
         }).join('');
-    }
-
-    function wireBeamSimulator() {
-        const calcBtn = document.getElementById('sim-calc-btn');
-        const out = document.getElementById('sim-output');
-        if (!calcBtn || !out) return;
-
-        function compute() {
-            const P = parseFloat(document.getElementById('sim-load').value) || 0;
-            const L = parseFloat(document.getElementById('sim-len').value) || 1;
-            const b = parseFloat(document.getElementById('sim-b').value) || 10;
-            const h = parseFloat(document.getElementById('sim-h').value) || 10;
-            const E = (parseFloat(document.getElementById('sim-e').value) || 200) * 1e9; // GPa -> Pa
-
-            const Lm = L / 1000;
-            const bm = b / 1000;
-            const hm = h / 1000;
-            const I = (bm * Math.pow(hm, 3)) / 12;
-            const maxMoment = (P * Lm) / 4; // N.m
-            const maxStressMPa = ((maxMoment * (hm / 2)) / I) / 1e6;
-            const maxDeflectionMm = ((P * Math.pow(Lm, 3)) / (48 * E * I)) * 1000;
-
-            out.innerHTML =
-                '<strong>Simply Supported Beam (Central Point Load):</strong><br>' +
-                'Max Bending Moment: <strong>' + maxMoment.toFixed(2) + ' N&middot;m</strong> &bull; ' +
-                'Max Bending Stress: <strong>' + maxStressMPa.toFixed(2) + ' MPa</strong> &bull; ' +
-                'Mid-span Deflection: <strong>' + maxDeflectionMm.toFixed(3) + ' mm</strong>';
-        }
-        compute();
-        calcBtn.addEventListener('click', compute);
     }
 })();

@@ -9,7 +9,7 @@ This static multipage portfolio separates presentation from verified structured 
 - `index.html` — Homepage, Hero, Latest Updates, About Me, Evidence-Based Competencies, Impact Snapshot, Contact
 - `leadership.html` — Academic Leadership Roles (8 current + prior roles), Institutional Labs Portfolio (10 initiatives), Innovation Ecosystem & Chart.js Impact Dashboard
 - `research.html` — Research Portfolio (21 Scholar works with APA/BibTeX export), Patents & Registered Designs, Searchable Student Success Stories
-- `learning-hub.html` — Dr. Kiran's Engineering Learning Hub (12 courses + local browser progress tracking + beam simulator) & Digital/EdTech Applications Portfolio
+- `learning-hub.html` — Dr. Kiran's Engineering Learning Hub (12 courses + local browser progress tracking) & Digital/EdTech Applications Portfolio
 - `portfolio.html` — Engineering & Maker Portfolio (11-stage stories), Recognitions & FDP Timeline, Interactive Global Engagement Map (Leaflet), Community/UBA SDG Impact, Insights Infrastructure
 - `Design_Thinking.HTML` — Interactive 5-Stage Design Thinking Workbench (Empathy, Define, Ideate, Prototype Canvas, Concept Quiz)
 - `data/*.json` — Centralized factual records (`profile.json`, `leadership.json`, `institutional-projects.json`, `impact-metrics.json`, `publications.json`, `patents.json`, `student-achievements.json`, `awards.json`, `courses.json`, `digital-platforms.json`, `maker-projects.json`, `collaborations.json`)
