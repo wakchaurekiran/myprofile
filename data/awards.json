@@ -234,7 +234,6 @@
   "certifications": [
     { "date": "Jan 2026", "category": "Leadership & Quality", "title": "Certified Lean Champion (5S & Six Sigma)", "issuer": "MSME TDC, Chennai", "credentialId": "STP/18731/LC/504/2025-26" },
     { "date": "Aug 2025", "category": "Leadership & Quality", "title": "Innovation Ambassador", "issuer": "Ministry of Education, Govt. of India", "credentialId": "IA/Foundation/1067865" },
-    { "date": "May 2025", "category": "Leadership & Quality", "title": "Understanding Incubation and Entrepreneurship", "issuer": "NPTEL", "credentialId": "NPTEL25DE07S649700313" },
     { "date": "July–Dec 2024", "category": "Leadership & Quality", "title": "Design Thinking and Innovation (79.6% • 4 Credits • 16 Weeks)", "issuer": "SWAYAM · AICTE & IDC School of Design, IIT Bombay (Prof. Ravi Poovaiah)", "details": "Online Assignments: 25/30 · Proctored Exam: 54.6/70 (Dec 2024) · Total Candidates Certified: 317", "credentialId": "SWAYAM Online Course Certification", "certificateImage": "assets/certificates/swayam-design-thinking-2024.png", "certificateAlt": "SWAYAM Online Course Certification for Design Thinking and Innovation (16-Week, 4-Credit, July–Dec 2024) awarded to Kiran Nanasaheb Wakchaure with 79.6% consolidated score by IDC School of Design, IIT Bombay and AICTE" },
     { "date": "Nov 2024", "category": "AI, IoT & Sustainability", "title": "Renewable Energy Technology Fundamentals", "issuer": "University of Colorado Boulder", "credentialId": "C0YN535DUYIB" },
     { "date": "Jul 2024", "category": "Leadership & Quality", "title": "Fab All-IN & Design The Thinking® Workshop", "issuer": "Fab Foundation / School of Design Thinking", "credentialId": "T5750OY6204" },
@@ -243,18 +242,13 @@
     { "date": "Jun 2024", "category": "AI, IoT & Sustainability", "title": "Stanford Code in Place (Python)", "issuer": "Stanford University", "credentialId": "j3ranv" },
     { "date": "Mar 2024", "category": "AI, IoT & Sustainability", "title": "Engineering Design for a Circular Economy", "issuer": "edX", "credentialId": "7be1b89eff1541faa58829bfbf0657e9" },
     { "date": "Feb 2024", "category": "CAD & Manufacturing", "title": "Product Design, Prototyping, and Testing", "issuer": "edX", "credentialId": "78d99190bd304a0b97380f571c557524" },
-    { "date": "Oct 2023", "category": "CAD & Manufacturing", "title": "Fundamentals of Additive Manufacturing & Design Tech (Elite+Silver)", "issuer": "NPTEL", "credentialId": "NPTEL23ME112S83990033720220678" },
     { "date": "Sep 2023", "category": "CAD & Manufacturing", "title": "Additive Manufacturing Specialization (5 Courses)", "issuer": "Arizona State University (Coursera)", "credentialId": "58FP6WNERJNR" },
     { "date": "Aug 2023", "category": "CAD & Manufacturing", "title": "Additive Manufacturing", "issuer": "University of Michigan (Coursera)", "credentialId": "XQ2XS5QL9NJC" },
     { "date": "Mar 2021", "category": "AI, IoT & Sustainability", "title": "AI for Everyone: Master the Basics", "issuer": "edX", "credentialId": "9433912563894e3dabe792ab016701dc" },
     { "date": "Jul 2020", "category": "AI, IoT & Sustainability", "title": "Introduction to Internet of Things (Grade S)", "issuer": "Stanford Engineering Center", "credentialId": "X509251" },
     { "date": "Jul 2019", "category": "CAD & Manufacturing", "title": "CSWP – Mechanical Design", "issuer": "Dassault Systèmes", "credentialId": "C-GNT4DK73WU", "badge": "Professional - Mechanical Design.png" },
     { "date": "Jul 2019", "category": "CAD & Manufacturing", "title": "CSWA – Mechanical Design & Additive Manufacturing", "issuer": "Dassault Systèmes", "credentialId": "C-ARFVKETGZX", "badge": "Associate - Mechanical Design.png" },
-    { "date": "Jul–Dec 2019", "category": "AI, IoT & Sustainability", "title": "Introduction to R Software (90.0% • Elite + Gold)", "issuer": "NPTEL (noc19-ma33)", "credentialId": "Course Certificate" },
-    { "date": "Jan–Apr 2019", "category": "CAD & Manufacturing", "title": "Kinematics of Mechanisms and Machines (67.0% • Elite)", "issuer": "NPTEL (noc19-me29)", "credentialId": "Course Certificate" },
-    { "date": "Jul–Dec 2017", "category": "CAD & Manufacturing", "title": "Spur and Helical Gear Cutting (80.0% • Elite)", "issuer": "NPTEL (noc17-mm15)", "credentialId": "Course Certificate" },
-    { "date": "Jan–Apr 2017", "category": "CAD & Manufacturing", "title": "Joining Technologies for Metals (62.0% • Elite)", "issuer": "NPTEL (noc17-me09)", "credentialId": "Course Certificate" },
-    { "date": "Verified CV", "category": "CAD & Manufacturing", "title": "Python for Data Science (NPTEL Elite), 3D Printing & Design (ATAL IIT Ropar), CIRTL Evidence-Based Teaching", "issuer": "NPTEL / IIT Ropar / Cornell CIRTL", "credentialId": "Verified CV Certificates" }
+    { "date": "Verified CV", "category": "CAD & Manufacturing", "title": "3D Printing & Design (ATAL IIT Ropar) & Evidence-Based Teaching (CIRTL Cornell)", "issuer": "AICTE ATAL / Cornell University CIRTL", "credentialId": "Verified CV Certificates" }
   ],
   "nptelPortal": {
     "lastVerified": "2026-12-17",
