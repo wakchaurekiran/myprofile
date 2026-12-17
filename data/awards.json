@@ -1,0 +1,151 @@
+{
+  "lastVerified": "2026-12-17",
+  "awards": [
+    {
+      "id": "aw-sw-fellow-2026",
+      "date": "December 2026",
+      "category": "Recognition",
+      "title": "SOLIDWORKS Academic Fellow Selection",
+      "issuer": "Dassault Systèmes / SOLIDWORKS Education",
+      "description": "Selected as SOLIDWORKS Academic Fellow in recognition of long-term excellence in CAD education, 55+ certified students, and international competition mentorship.",
+      "impact": "Strengthens Sanjivani University's Digital Engineering & Virtual Twin curriculum vision.",
+      "evidence": "Reported December 2026 milestone; official badge/letter requested for repository archive"
+    },
+    {
+      "id": "aw-ihfc-2026",
+      "date": "June 2026",
+      "category": "Award",
+      "title": "Best Presentation Award – Lab to Market Programme",
+      "issuer": "IHFC (I-Hub Foundation for Cobotics, IIT Delhi) & U.S. Embassy, India",
+      "description": "Honoured for translational research presentation, customer discovery, and technology commercialization roadmap.",
+      "impact": "Applied directly to university startup mentoring and Tinkerers' Lab translational projects.",
+      "evidence": "Verified on LinkedIn profile"
+    },
+    {
+      "id": "aw-slugme-2023",
+      "date": "November 2023",
+      "category": "Award",
+      "title": "Winner & Best Design Award – SLUGME Fab Design Contest",
+      "issuer": "Fab Foundation & Dassault Systèmes SOLIDWORKS (USA)",
+      "description": "Achieved Best Design Award competing across 20+ countries ($1,000 prize) for socially impactful digital fabrication design.",
+      "impact": "Demonstrated global competitiveness of student-faculty maker teams.",
+      "evidence": "Verified on LinkedIn & resume_9_3.pdf"
+    },
+    {
+      "id": "aw-rdme-2021",
+      "date": "2021",
+      "category": "Award",
+      "title": "Best Research Paper Award – 9th National Conference (RDME 2021)",
+      "issuer": "MES College of Engineering, Pune",
+      "description": "Recognized at national level for research contribution in Mechanical Engineering.",
+      "impact": "Advanced applied manufacturing & design research portfolio.",
+      "evidence": "Verified in resume_9_3.pdf"
+    },
+    {
+      "id": "aw-nptel-2017",
+      "date": "2017",
+      "category": "Mentoring",
+      "title": "NPTEL Top Performing Mentor",
+      "issuer": "NPTEL, MHRD Government of India",
+      "description": "Awarded for outstanding student mentorship in the NPTEL course 'Spur and Helical Gear Cutting'.",
+      "impact": "Established blended MOOC-plus-mentoring culture across mechanical engineering batches.",
+      "evidence": "Verified in resume_9_3.pdf"
+    },
+    {
+      "id": "aw-imme17-2017",
+      "date": "March 2017",
+      "category": "Award",
+      "title": "Best Paper in Session – International Conference IMME17",
+      "issuer": "NIT Trichy",
+      "description": "Best oral presentation award for 'Multi-objective optimization of Friction Stir Welding of 6082-T6 using Hybrid Taguchi-GRA-ANN Method'.",
+      "impact": "Core paper accumulated 73+ citations on Google Scholar.",
+      "evidence": "Verified on LinkedIn, resume_9_3.pdf & Google Scholar"
+    }
+  ],
+  "professionalDevelopment": [
+    {
+      "id": "pd-iitd-2026",
+      "date": "5–11 December 2026",
+      "title": "Design as Problem Solving – Makerspace FDP 2.0",
+      "institution": "Indian Institute of Technology (IIT) Delhi",
+      "description": "Intensive hands-on Faculty Development Programme in rapid prototyping, makerspace pedagogy, and problem-driven engineering culminating in the FruitFull prototype.",
+      "impact": "Direct methodology transfer to Sanjivani University Tinkerers' Lab and Idea Lab.",
+      "sourceUrl": "https://wakchaurekiran.github.io/iit-delhi-fdp2-docs/"
+    },
+    {
+      "id": "pd-bits-2026",
+      "date": "22–25 March 2026",
+      "title": "LEAD-Academics Leadership Programme",
+      "institution": "BITS Pilani",
+      "description": "Executive academic leadership programme focusing on institutional governance, research strategy, and higher-education innovation.",
+      "impact": "Informed institutional project coordination, IIC 8.0 governance, and honours curriculum proposals.",
+      "sourceUrl": ""
+    },
+    {
+      "id": "pd-tinkerers-2026",
+      "date": "9 February 2026",
+      "title": "Tinkerers’ Lab Inauguration & Operational Launch",
+      "institution": "Sanjivani University & Maker Bhavan Foundation",
+      "description": "Formal launch of the Maker Bhavan Foundation Tinkerers' Lab under a ₹38 lakh 5-year institutional grant.",
+      "impact": "Active prototyping hub with ₹1.65 lakh consultancy achieved by 30 Nov 2026 (reported).",
+      "sourceUrl": ""
+    },
+    {
+      "id": "pd-iitm-mcmaster-2023",
+      "date": "27–29 September 2023",
+      "title": "Progress in Structural Aluminum Die Casting: Alloy, Process and Joining",
+      "institution": "IIT Madras & McMaster University (Canada)",
+      "description": "International joint short course on lightweight aluminium alloys and advanced joining.",
+      "impact": "Applied to dissimilar aluminium underwater FSW research.",
+      "sourceUrl": ""
+    },
+    {
+      "id": "pd-gian-2020",
+      "date": "16–21 October 2020",
+      "title": "GIAN Course: Friction Stir Processing",
+      "institution": "IIT Gandhinagar",
+      "description": "One-week Global Initiative of Academic Networks programme on friction stir processing.",
+      "impact": "Strengthened doctoral FSW characterization and fixture design.",
+      "sourceUrl": ""
+    },
+    {
+      "id": "pd-iitb-2020",
+      "date": "16–18 December 2020",
+      "title": "Hands-on Multimodal Characterization",
+      "institution": "IIT Bombay",
+      "description": "Three-day workshop on advanced microstructural and mechanical material characterization.",
+      "impact": "Supported metallographic analysis of FSW and WAAM specimens.",
+      "sourceUrl": ""
+    },
+    {
+      "id": "pd-iitkgp-2018",
+      "date": "20–26 April 2018",
+      "title": "Advanced CAD-CAM Application in CNC Machining",
+      "institution": "IIT Kharagpur",
+      "description": "Seven-day intensive programme on CNC machining toolpaths and CAD/CAM integration.",
+      "impact": "Integrated into UG CAD/CAM laboratory teaching.",
+      "sourceUrl": ""
+    }
+  ],
+  "certifications": [
+    { "date": "Jan 2026", "category": "Leadership & Quality", "title": "Certified Lean Champion (5S & Six Sigma)", "issuer": "MSME TDC, Chennai", "credentialId": "STP/18731/LC/504/2025-26" },
+    { "date": "Aug 2025", "category": "Leadership & Quality", "title": "Innovation Ambassador", "issuer": "Ministry of Education, Govt. of India", "credentialId": "IA/Foundation/1067865" },
+    { "date": "May 2025", "category": "Leadership & Quality", "title": "Understanding Incubation and Entrepreneurship", "issuer": "NPTEL", "credentialId": "NPTEL25DE07S649700313" },
+    { "date": "Dec 2024", "category": "Leadership & Quality", "title": "Design Thinking and Innovation (79.6%)", "issuer": "SWAYAM MHRD", "credentialId": "Roll No. MR19000830" },
+    { "date": "Nov 2024", "category": "AI, IoT & Sustainability", "title": "Renewable Energy Technology Fundamentals", "issuer": "University of Colorado Boulder", "credentialId": "C0YN535DUYIB" },
+    { "date": "Jul 2024", "category": "Leadership & Quality", "title": "Fab All-IN & Design The Thinking® Workshop", "issuer": "Fab Foundation / School of Design Thinking", "credentialId": "T5750OY6204" },
+    { "date": "Jul 2024", "category": "AI, IoT & Sustainability", "title": "Quantum Machine Learning (with IBM Quantum)", "issuer": "Hasso Plattner Institute", "credentialId": "URL-6A6828C3B546" },
+    { "date": "Jul 2024", "category": "AI, IoT & Sustainability", "title": "Rocket Science for Everyone", "issuer": "Yale University (Coursera)", "credentialId": "84ede9407530457adf4071aa373b481d" },
+    { "date": "Jun 2024", "category": "AI, IoT & Sustainability", "title": "Stanford Code in Place (Python)", "issuer": "Stanford University", "credentialId": "j3ranv" },
+    { "date": "Mar 2024", "category": "AI, IoT & Sustainability", "title": "Engineering Design for a Circular Economy", "issuer": "edX", "credentialId": "7be1b89eff1541faa58829bfbf0657e9" },
+    { "date": "Feb 2024", "category": "CAD & Manufacturing", "title": "Product Design, Prototyping, and Testing", "issuer": "edX", "credentialId": "78d99190bd304a0b97380f571c557524" },
+    { "date": "Oct 2023", "category": "CAD & Manufacturing", "title": "Fundamentals of Additive Manufacturing & Design Tech (Elite+Silver)", "issuer": "NPTEL", "credentialId": "NPTEL23ME112S83990033720220678" },
+    { "date": "Sep 2023", "category": "CAD & Manufacturing", "title": "Additive Manufacturing Specialization (5 Courses)", "issuer": "Arizona State University (Coursera)", "credentialId": "58FP6WNERJNR" },
+    { "date": "Aug 2023", "category": "CAD & Manufacturing", "title": "Additive Manufacturing", "issuer": "University of Michigan (Coursera)", "credentialId": "XQ2XS5QL9NJC" },
+    { "date": "Mar 2021", "category": "AI, IoT & Sustainability", "title": "AI for Everyone: Master the Basics", "issuer": "edX", "credentialId": "9433912563894e3dabe792ab016701dc" },
+    { "date": "Jul 2020", "category": "AI, IoT & Sustainability", "title": "Introduction to Internet of Things (Grade S)", "issuer": "Stanford Engineering Center", "credentialId": "X509251" },
+    { "date": "Jul 2019", "category": "CAD & Manufacturing", "title": "CSWP – Mechanical Design", "issuer": "Dassault Systèmes", "credentialId": "C-GNT4DK73WU", "badge": "Professional - Mechanical Design.png" },
+    { "date": "Jul 2019", "category": "CAD & Manufacturing", "title": "CSWA – Mechanical Design & Additive Manufacturing", "issuer": "Dassault Systèmes", "credentialId": "C-ARFVKETGZX", "badge": "Associate - Mechanical Design.png" },
+    { "date": "Verified CV", "category": "CAD & Manufacturing", "title": "NPTEL Elite+Gold (R Software), Python, Kinematics, Joining & Gear Cutting", "issuer": "NPTEL / IIT Ropar ATAL / CIRTL Cornell", "credentialId": "Multiple Verified Certificates" }
+  ]
+}

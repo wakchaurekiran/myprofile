@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Kiran's Engineering Learning Hub &amp; EdTech Portfolio</title>
+    <meta name="description" content="Interactive engineering courses, simulations, Design Thinking Workbench, Kinematics of Machines platform, COIL Entrepreneurship portal, and EdTech applications by Dr. Kiran Wakchaure.">
+    <link rel="canonical" href="https://wakchaurekiran.github.io/myprofile/learning-hub.html">
+    <link rel="shortcut icon" href="sanjivani_university_logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="container">
+                <ul class="breadcrumb" aria-label="Breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li>Engineering Learning Hub &amp; EdTech</li>
+                </ul>
+                <h1>Dr. Kiran&rsquo;s Engineering Learning Hub</h1>
+                <p>Twelve structured engineering, manufacturing, design thinking, and entrepreneurship courses paired with live interactive web applications and numerical tools.</p>
+            </div>
+        </section>
+
+        <!-- Courses Portal -->
+        <section class="section" id="courses">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Interactive Pedagogy</span>
+                    <h2 class="section-title">Course Directory (12 Courses)</h2>
+                    <p class="section-subtitle" id="progress-summary">Loading courses...</p>
+                </div>
+
+                <div class="controls-bar">
+                    <div class="filter-pills" id="course-filters">
+                        <button type="button" class="filter-pill active" data-cat="all">All Courses (12)</button>
+                        <button type="button" class="filter-pill" data-cat="Mechanics & Design">Mechanics &amp; Design</button>
+                        <button type="button" class="filter-pill" data-cat="Digital Manufacturing">Digital Manufacturing</button>
+                        <button type="button" class="filter-pill" data-cat="Innovation & Maker">Innovation &amp; Maker</button>
+                        <button type="button" class="filter-pill" data-cat="Research & Entrepreneurship">Research &amp; Entrepreneurship</button>
+                    </div>
+                    <div class="search-wrap">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="text" id="course-search" class="search-input" placeholder="Search course, syllabus topic, or tool...">
+                    </div>
+                </div>
+
+                <div id="courses-grid" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- Quick Interactive Numerical Sandbox -->
+        <section class="section section-alt" id="simulator">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Interactive Engineering Tool</span>
+                    <h2 class="section-title">Strength of Materials &amp; CAD Sizing Quick Calculator</h2>
+                    <p class="section-subtitle">Explore bending moment, flexural stress, and deflection for a rectangular beam under a central point load. For full mechanism synthesis, launch <a href="https://wakchaurekiran.github.io/kinematics-of-machines/" target="_blank" rel="noopener">KineLab</a> or the <a href="Design_Thinking.HTML">Design Thinking Workbench</a>.</p>
+                </div>
+
+                <div class="card">
+                    <div class="grid-4" style="margin-bottom:1rem;">
+                        <label><span style="font-size:0.8rem;font-weight:600;">Load P (N)</span><input class="form-input" id="sim-load" type="number" value="1500"></label>
+                        <label><span style="font-size:0.8rem;font-weight:600;">Span L (mm)</span><input class="form-input" id="sim-len" type="number" value="800"></label>
+                        <label><span style="font-size:0.8rem;font-weight:600;">Width b (mm)</span><input class="form-input" id="sim-b" type="number" value="30"></label>
+                        <label><span style="font-size:0.8rem;font-weight:600;">Depth h (mm)</span><input class="form-input" id="sim-h" type="number" value="40"></label>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-end;">
+                        <label style="max-width:220px;"><span style="font-size:0.8rem;font-weight:600;">Young&rsquo;s Modulus E (GPa)</span><input class="form-input" id="sim-e" type="number" value="200"></label>
+                        <button type="button" id="sim-calc-btn" class="btn btn-primary"><i class="fas fa-calculator"></i> Calculate Beam Response</button>
+                    </div>
+                    <div id="sim-output" class="quote-box" style="margin-top:1.25rem;margin-bottom:0;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EdTech & Digital Applications Portfolio -->
+        <section class="section" id="edtech">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Software &amp; Educational Platforms</span>
+                    <h2 class="section-title">Digital Applications &amp; EdTech Portfolio</h2>
+                    <p class="section-subtitle">Interactive web platforms built for engineering education and international collaboration. Private student records are never exposed.</p>
+                </div>
+
+                <div id="edtech-grid" class="grid-2"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/site.js"></script>
+    <script src="js/learning-hub.js"></script>
+</body>
+
+</html>

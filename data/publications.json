@@ -1,0 +1,243 @@
+{
+  "lastVerified": "2026-12-17",
+  "scholarUrl": "https://scholar.google.com/citations?hl=en&user=DdO3ybQAAAAJ&view_op=list_works&sortby=pubdate",
+  "orcidUrl": "https://orcid.org/0000-0002-4275-0681",
+  "metrics": {
+    "totalCitations": 198,
+    "recentCitationsSince2021": 182,
+    "hIndex": 6,
+    "i10Index": 6,
+    "totalIndexedWorks": 21
+  },
+  "thematicAreas": [
+    "Friction Stir Welding",
+    "Wire Arc Additive Manufacturing",
+    "Additive Manufacturing & DfAM",
+    "Material Characterisation",
+    "Process Optimisation",
+    "Digital Twins & Virtual Engineering",
+    "Robotics, IoT & Engineering Education"
+  ],
+  "publications": [
+    {
+      "id": "pub-2026-1",
+      "year": 2026,
+      "type": "Journal",
+      "domain": "Friction Stir Welding",
+      "title": "Microstructural Analysis of Underwater Friction Stir Welding of Dissimilar Aluminum Alloys AA6063-T6 and AA5083-H32",
+      "authors": "S. Gadakh, C. Nayak, B. Pattnaik, K. Wakchaure",
+      "venue": "Metallography, Microstructure, and Analysis, 1–12",
+      "doi": "",
+      "citations": 0
+    },
+    {
+      "id": "pub-2026-2",
+      "year": 2026,
+      "type": "Journal",
+      "domain": "Wire Arc Additive Manufacturing",
+      "title": "Wire arc additive manufacturing: A review on quality enhancement using nano-particle reinforcement",
+      "authors": "N. Surner, K. Fuse, K. Wakchaure, V. Patel",
+      "venue": "Journal of Materials Research and Technology, 41, 834–862",
+      "doi": "",
+      "citations": 20
+    },
+    {
+      "id": "pub-2025-1",
+      "year": 2025,
+      "type": "Conference",
+      "domain": "Additive Manufacturing & DfAM",
+      "title": "Artificial Neural Network-Based Image Processing Framework with Additive Manufacturing Methods",
+      "authors": "H. P. Varade, K. N. Wakchaure",
+      "venue": "2025 International Conference on Intelligent & Innovative Practices",
+      "doi": "",
+      "citations": 0
+    },
+    {
+      "id": "pub-2025-2",
+      "year": 2025,
+      "type": "Conference",
+      "domain": "Wire Arc Additive Manufacturing",
+      "title": "A Review on Wire Arc Additive Manufacturing of Inconel Alloys",
+      "authors": "D. Patel, K. Fuse, N. Surner, K. Wakchaure",
+      "venue": "Engineering Proceedings, 114(1), 6",
+      "doi": "",
+      "citations": 2
+    },
+    {
+      "id": "pub-2025-3",
+      "year": 2025,
+      "type": "Journal",
+      "domain": "Wire Arc Additive Manufacturing",
+      "title": "Enhancing mechanical properties of wire arc additively manufactured SS316L alloy via TLBO-based parameter optimization and microalloying with SiC nanoparticles",
+      "authors": "N. Surner, K. Fuse, K. Wakchaure, V. Patel",
+      "venue": "Journal of Materials Research and Technology",
+      "doi": "",
+      "citations": 3
+    },
+    {
+      "id": "pub-2025-4",
+      "year": 2025,
+      "type": "Conference",
+      "domain": "Robotics, IoT & Engineering Education",
+      "title": "Wearable IoT-Based Animal Distraction Device for Mitigating Human-Wildlife Conflicts",
+      "authors": "K. Wakchaure, P. Vibhute, M. Dhatrak, K. Fuse, S. Kulkarni",
+      "venue": "2025 IEEE 6th India Council International Subsections Conference (INDISCON), 1–6",
+      "doi": "",
+      "citations": 0
+    },
+    {
+      "id": "pub-2025-5",
+      "year": 2025,
+      "type": "Conference",
+      "domain": "Digital Twins & Virtual Engineering",
+      "title": "Digital twin: an augmented reality based additive manufacturing system",
+      "authors": "V. Kumar, P. Mane, K. Wakchaure, S. S. P. M. Sharma",
+      "venue": "IET Conference Proceedings, CP920, 633–641",
+      "doi": "",
+      "citations": 0
+    },
+    {
+      "id": "pub-2025-6",
+      "year": 2025,
+      "type": "Conference",
+      "domain": "Process Optimisation",
+      "title": "Regression modeling and analysis of resistance spot welding of galvanised steel",
+      "authors": "T. A. Gulabsingh, K. N. Wakchaure, B. D. Popatrao, S. Kakade",
+      "venue": "AIP Conference Proceedings, 3175(1), 020097",
+      "doi": "",
+      "citations": 0
+    },
+    {
+      "id": "pub-2025-7",
+      "year": 2025,
+      "type": "Journal",
+      "domain": "Process Optimisation",
+      "title": "Abrasive waterjet machining of titanium alloy using an integrated approach of taguchi-based passing vehicle search algorithm",
+      "authors": "K. Fuse, J. Vora, K. Wakchaure, V. K. Patel, R. Chaudhari, K. K. Saxena",
+      "venue": "International Journal on Interactive Design and Manufacturing (IJIDeM), 19(3)",
+      "doi": "",
+      "citations": 29
+    },
+    {
+      "id": "pub-2024-1",
+      "year": 2024,
+      "type": "Journal",
+      "domain": "Friction Stir Welding",
+      "title": "Investigation on submerged friction stir welding of AZ31B magnesium alloy under the influence of rotation speed",
+      "authors": "K. Fuse, K. Wakchaure, V. Badheka, V. Patel",
+      "venue": "Journal of Advanced Joining Processes, 10, 100232",
+      "doi": "",
+      "citations": 16
+    },
+    {
+      "id": "pub-2024-2",
+      "year": 2024,
+      "type": "Conference",
+      "domain": "Process Optimisation",
+      "title": "Integrating FMEA and DEMATEL Methods for Identification of Leakage of Oil in Hydraulic Cylinder Assembly",
+      "authors": "K. Fuse, B. Abhinaya, J. Solanki, K. Wakchaure, N. Surner",
+      "venue": "Advances in Manufacturing Engineering (ICFAMMT 2024), 395",
+      "doi": "",
+      "citations": 2
+    },
+    {
+      "id": "pub-2024-3",
+      "year": 2024,
+      "type": "Conference",
+      "domain": "Friction Stir Welding",
+      "title": "Investigation of Material Movement in Friction Stir Welding with Plasticine as an Analogue",
+      "authors": "K. Wakchaure, K. Fuse, A. Thakur, N. Surner",
+      "venue": "International Conference on Futuristic Advancements in Materials, Manufacturing and Thermal Sciences (ICFAMMT 2024)",
+      "doi": "",
+      "citations": 0
+    },
+    {
+      "id": "pub-2023-1",
+      "year": 2023,
+      "type": "Journal",
+      "domain": "Material Characterisation",
+      "title": "The Effect of Cooling Temperature on Microstructure and Mechanical Properties of Al 6061-T6 Aluminum Alloy during Submerged Friction Stir Welding",
+      "authors": "K. Wakchaure, R. Chaudhari, A. Thakur, K. Fuse, L. N. Lopez de Lacalle, J. Vora",
+      "venue": "Metals, 13(7), 1159",
+      "doi": "10.3390/met13071159",
+      "citations": 27
+    },
+    {
+      "id": "pub-2023-2",
+      "year": 2023,
+      "type": "Journal",
+      "domain": "Material Characterisation",
+      "title": "Mechanical and microstructural characteristics of underwater friction stir welded AA 6061-T6 joints using a hybrid GRA-artificial neural network approach",
+      "authors": "K. Wakchaure, A. Thakur",
+      "venue": "Materials Physics and Mechanics, 51(1), 119–141",
+      "doi": "10.18149/MPM.5112023_11",
+      "citations": 11
+    },
+    {
+      "id": "pub-2023-3",
+      "year": 2023,
+      "type": "Conference",
+      "domain": "Robotics, IoT & Engineering Education",
+      "title": "Design and Development of Low-Cost Myoelectric Prosthetic Arm for Upper Limb Amputees",
+      "authors": "N. Nibe, N. Barpute, Y. Pawar, R. Sutar, K. N. Wakchaure",
+      "venue": "2023 4th International Conference on Computation, Automation and Knowledge Management (ICCAKM), Dubai, pp. 1–6",
+      "doi": "10.1109/ICCAKM58659.2023.10449544",
+      "citations": 3
+    },
+    {
+      "id": "pub-2023-4",
+      "year": 2023,
+      "type": "Conference",
+      "domain": "Digital Twins & Virtual Engineering",
+      "title": "Augmented Reality Business Card: Revolutionizing Networking",
+      "authors": "P. Mane, K. Wakchaure",
+      "venue": "2023 4th International Conference on Computation, Automation and Knowledge Management (ICCAKM), Dubai, pp. 1–5",
+      "doi": "10.1109/ICCAKM58659.2023.10449545",
+      "citations": 3
+    },
+    {
+      "id": "pub-2022-1",
+      "year": 2022,
+      "type": "Book Chapter",
+      "domain": "Process Optimisation",
+      "title": "Taguchi-GRA-Based Multiobjective Optimization of Underwater Friction Stir Welding of AA 6061-T6 Alloy",
+      "authors": "K. Wakchaure, A. Thakur",
+      "venue": "Modern Manufacturing Systems, Apple Academic Press, pp. 261–277",
+      "doi": "10.1201/9781003284024-22",
+      "citations": 2
+    },
+    {
+      "id": "pub-2022-2",
+      "year": 2022,
+      "type": "Journal",
+      "domain": "Friction Stir Welding",
+      "title": "Mathematical and Experimental Examination of the Effect of the Stepped Pin Tool Profile on the Characterization of AA 6061-T6 Underwater Friction Stir Welding",
+      "authors": "K. N. Wakchaure, A. G. Thakur",
+      "venue": "Metallurgical and Materials Engineering, 28(4), 593–623",
+      "doi": "10.56801/MME869",
+      "citations": 3
+    },
+    {
+      "id": "pub-2018-1",
+      "year": 2018,
+      "type": "Journal",
+      "domain": "Process Optimisation",
+      "title": "Multi-Objective Optimization of Friction Stir Welding of Aluminium Alloy 6082-T6 Using Hybrid Taguchi-Grey Relation Analysis-ANN Method",
+      "authors": "K. N. Wakchaure, A. G. Thakur, V. Gadakh, A. Kumar",
+      "venue": "Materials Today: Proceedings, 5(2), 7150–7159",
+      "doi": "10.1016/j.matpr.2017.11.38",
+      "citations": 73
+    },
+    {
+      "id": "pub-2012-1",
+      "year": 2012,
+      "type": "Conference",
+      "domain": "Robotics, IoT & Engineering Education",
+      "title": "Kinematics Modelling of Mecanum Wheeled Mobile Platform",
+      "authors": "K. Wakchaure, S. Bhaskar, A. Thakur, G. Modak",
+      "venue": "Department of Mechanical Engineering, SRES’s College of Engineering",
+      "doi": "",
+      "citations": 4
+    }
+  ]
+}

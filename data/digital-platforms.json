@@ -1,0 +1,77 @@
+{
+  "lastVerified": "2026-12-17",
+  "platforms": [
+    {
+      "id": "app-kinelab",
+      "title": "KineLab — Kinematics of Machines Interactive Learning Platform",
+      "purpose": "Interactive web laboratory for MEPC203 Kinematics of Machines enabling real-time mechanism visualization and kinematic analysis.",
+      "problem": "Static textbook diagrams make velocity/acceleration and four-bar linkage motion hard for students to intuit.",
+      "features": ["Interactive mechanism modules", "Visual kinematics exploration", "Course-aligned numerical practice"],
+      "stack": ["HTML5", "CSS3", "JavaScript", "GitHub Pages"],
+      "liveUrl": "https://wakchaurekiran.github.io/kinematics-of-machines/",
+      "repoUrl": "https://github.com/wakchaurekiran/kinematics-of-machines",
+      "impact": "Actively used for undergraduate Kinematics of Machines instruction at Sanjivani University.",
+      "status": "Live & Verified"
+    },
+    {
+      "id": "app-coil",
+      "title": "COIL Entrepreneurship Programme Platform",
+      "purpose": "Collaborative Online International Learning (COIL) hub supporting cross-border entrepreneurship and startup sessions.",
+      "problem": "Provide structured asynchronous/synchronous materials for international student cohorts working on venture ideation.",
+      "features": ["Session schedules & modules", "Startup ideation frameworks", "Collaborative cohort resources"],
+      "stack": ["HTML5", "CSS3", "JavaScript", "GitHub Pages"],
+      "liveUrl": "https://wakchaurekiran.github.io/coil-entrepreneurship-2026/",
+      "repoUrl": "https://github.com/wakchaurekiran/coil-entrepreneurship-2026",
+      "impact": "Facilitated international COIL sessions involving UTAS–Shinas (Oman).",
+      "status": "Live & Verified"
+    },
+    {
+      "id": "app-iitd-fdp",
+      "title": "IIT Delhi Makerspace FDP 2.0 & FruitFull Documentation Portal",
+      "purpose": "Technical documentation portal capturing learnings from IIT Delhi Makerspace FDP 2.0 and Team Magenta's FruitFull prototype.",
+      "problem": "Preserve open engineering notes, bill of materials, CAD/electronics integration, and prototyping milestones.",
+      "features": ["Structured daily engineering logs", "FruitFull prototype documentation", "Open educational documentation"],
+      "stack": ["HTML5", "CSS3", "GitHub Pages"],
+      "liveUrl": "https://wakchaurekiran.github.io/iit-delhi-fdp2-docs/",
+      "repoUrl": "https://github.com/wakchaurekiran/iit-delhi-fdp2-docs",
+      "impact": "Serves as a replicable maker documentation template for faculty and students.",
+      "status": "Live & Verified"
+    },
+    {
+      "id": "app-dt-hub",
+      "title": "Design Thinking Interactive Learning Website",
+      "purpose": "Interactive 5-stage Design Thinking course portal with browser-based Empathy Map, POV/HMW, SCAMPER, Sketchpad, and Quiz tools.",
+      "problem": "Replace static placeholders with hands-on digital templates accessible on any laptop or mobile browser.",
+      "features": ["Empathy Map sticky builder", "POV/HMW generator", "SCAMPER Idea Board", "HTML5 Prototype Sketchpad", "Concept Quiz"],
+      "stack": ["HTML5", "CSS3", "Vanilla JS", "Canvas API", "LocalStorage"],
+      "liveUrl": "Design_Thinking.HTML",
+      "repoUrl": "https://github.com/wakchaurekiran/myprofile",
+      "impact": "Integrated into Design Thinking & Idea Lab coursework.",
+      "status": "Live & Verified"
+    },
+    {
+      "id": "app-icpas",
+      "title": "Makerspace ICPAS – Integrated Competency and Project Assessment System",
+      "purpose": "Competency and project assessment workflow for Makerspace / Tinkerers’ Lab student skill tracking.",
+      "problem": "Track hands-on lab equipment safety clearances, maker competencies, and project milestones systematically.",
+      "features": ["Competency rubric tracking", "Project milestone evaluation", "Lab workflow organization"],
+      "stack": ["Web Application Architecture (Institutional Deployment)"],
+      "liveUrl": "",
+      "repoUrl": "",
+      "impact": "Supports structured lab competency assessment; public demo URL and screenshots pending institutional clearance.",
+      "status": "Institutional / URL Pending Verification"
+    },
+    {
+      "id": "app-sif",
+      "title": "Sanjivani Innovation Front",
+      "purpose": "Institutional portal highlighting campus hackathons, IIC initiatives, and student innovation pipelines.",
+      "problem": "Centralize university-wide innovation announcements, team updates, and event participation.",
+      "features": ["Event showcase", "Innovation ecosystem updates"],
+      "stack": ["Web Platform (Institutional)"],
+      "liveUrl": "",
+      "repoUrl": "",
+      "impact": "Institutional innovation showcase; verified public URL pending archive.",
+      "status": "Institutional / URL Pending Verification"
+    }
+  ]
+}

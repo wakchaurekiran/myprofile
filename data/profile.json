@@ -1,0 +1,143 @@
+{
+  "name": "Dr. Kiran N. Wakchaure",
+  "designation": "Associate Professor & Director – Projects",
+  "institution": "Sanjivani University",
+  "location": "Kopargaon, Dist. Ahilyanagar (Ahmednagar), Maharashtra, India",
+  "photo": "knw_1.png",
+  "universityLogo": "sanjivani_university_logo.png",
+  "leadershipValues": "Visionary. Methodical. Empathetic.",
+  "vision": "Empowering the next generation of engineers, innovators and entrepreneurs through experiential education, digital manufacturing, interdisciplinary innovation and industry-academia collaboration, with a special focus on rural transformation.",
+  "identities": [
+    "Academician",
+    "Innovation & Academic Leader",
+    "Digital Manufacturing Expert",
+    "Maker Educator",
+    "Researcher",
+    "Technology & Entrepreneurship Mentor",
+    "SOLIDWORKS Academic Fellow",
+    "Fab Academy Graduate"
+  ],
+  "recognitionsHero": [
+    {
+      "title": "SOLIDWORKS Academic Fellow",
+      "period": "December 2026",
+      "badge": "Professional - Mechanical Design.png",
+      "verification": "Reported milestone (award certificate asset requested for archive)"
+    },
+    {
+      "title": "Fab Academy Graduate",
+      "period": "2022 (Vigyan Ashram, MIT CBA)",
+      "badge": "Fab_Lab_logo.svg",
+      "url": "https://fabacademy.org/2022/labs/vigyanashram/students/kiran-wakchaure/index.html",
+      "verification": "Verified public Fab Academy portfolio"
+    }
+  ],
+  "biography": "Dr. Kiran N. Wakchaure is an Associate Professor and Director – Projects at Sanjivani University, Kopargaon, with over 15 years of academic, research, and institutional leadership experience since February 2011. Holding a Ph.D. in Mechanical Engineering (Friction Stir Welding, Savitribai Phule Pune University, 2022) and diplomas from MIT's Fab Academy (2022) and Fab All-In (2024), he bridges traditional engineering fundamentals with digital fabrication, additive manufacturing, IoT/AI integration, and grassroots innovation.",
+  "teachingPhilosophy": "Grounded in William Butler Yeats' maxim — 'Education is not the filling of a pail, but the lighting of a fire' — teaching is treated as an experiential, hands-on journey where students transition from passive learners into makers, inventors, and problem-solvers capable of building real-world hardware and software solutions.",
+  "leadershipPhilosophy": "Guided by the values Visionary, Methodical, and Empathetic, academic leadership focuses on building sustainable laboratory ecosystems, transparent student mentorship pipelines, and inclusive opportunities that enable students from rural and semi-urban backgrounds to compete at national and global stages.",
+  "researchInterests": {
+    "active": [
+      "Submerged & Underwater Friction Stir Welding",
+      "Wire Arc Additive Manufacturing (WAAM) & Nanoparticle Reinforcement",
+      "FDM Additive Manufacturing & Design for Additive Manufacturing (DfAM)",
+      "Material Characterisation & Microstructural Analysis",
+      "Hybrid Metaheuristic & ANN Process Optimisation",
+      "Experiential Learning & Engineering Education"
+    ],
+    "emerging": [
+      "Laser Powder Bed Fusion (LPBF)",
+      "Digital Twins & Augmented Reality Virtual Engineering",
+      "Physical AI & Sustainable Construction Materials"
+    ]
+  },
+  "competencyAreas": [
+    {
+      "category": "Digital Manufacturing & Additive Fabrication",
+      "evidence": "Fab Academy Graduate (2022), Fab Lab Instructor, ASU & UMich Additive Manufacturing Specializations, NPTEL AM Elite+Silver, CSWA-AM",
+      "tools": ["FDM / SLS / SLA 3D Printing", "CNC Machining & Mastercam", "Laser Cutting", "DFM & Polymer Composites", "WAAM"]
+    },
+    {
+      "category": "CAD, CAE & Virtual Engineering",
+      "evidence": "SOLIDWORKS Academic Fellow (Dec 2026), CSWP (C-GNT4DK73WU), CSWA (C-ARFVKETGZX), 55+ students certified, IDC IIT Bombay & Pragati Pattern FEA/CFD consultancy",
+      "tools": ["SOLIDWORKS", "Autodesk Fusion 360", "CATIA", "PTC Creo", "AutoCAD", "ANSYS / FEA", "MATLAB"]
+    },
+    {
+      "category": "Embedded Systems, IoT & AI Integration",
+      "evidence": "Stanford IoT (Grade S), Stanford Code in Place (Python), HPI Quantum ML, IEEE INDISCON 2025 IoT publication, e-Yantra & IIT Delhi FDP 2.0 prototypes",
+      "tools": ["Arduino & ESP32", "EAGLE PCB Design", "Soldering & Circuit Prototyping", "Python", "Git & Web Platforms"]
+    },
+    {
+      "category": "Innovation, Quality & Academic Leadership",
+      "evidence": "Director – Projects, IIC 8.0 President, MSME Certified Lean Champion (Six Sigma & 5S), MoE Innovation Ambassador, BITS Pilani LEAD-Academics",
+      "tools": ["Design Thinking", "Six Sigma & 5S", "Patent & Design Filing", "Startup Incubation Mentoring", "COIL & SDGs"]
+    }
+  ],
+  "memberships": [
+    { "role": "Professional Member (Lifetime)", "body": "Institution of Engineers (India)", "since": "2017" },
+    { "role": "Professional Member (Lifetime)", "body": "Association for Machines and Mechanisms (AMM)", "since": "2021" },
+    { "role": "Mentor of Change", "body": "Atal Innovation Mission (AIM), NITI Aayog / MHRD", "since": "2022" },
+    { "role": "Master Trainer / Mentor", "body": "Maharashtra Youth for Climate Action (UNICEF – DTE Govt. of Maharashtra)", "since": "2023" },
+    { "role": "Member", "body": "Fab Academy Makers Community", "since": "2022" },
+    { "role": "Former Academic Council Member", "body": "Sanjivani College of Engineering", "since": "2019–2022" }
+  ],
+  "links": {
+    "academicWebsite": "https://wakchaurekiran.github.io/myprofile/",
+    "linkedin": "https://www.linkedin.com/in/dr-kiran-wakchaure/",
+    "googleScholar": "https://scholar.google.com/citations?hl=en&user=DdO3ybQAAAAJ&view_op=list_works&sortby=pubdate",
+    "github": "https://github.com/wakchaurekiran",
+    "orcid": "https://orcid.org/0000-0002-4275-0681",
+    "fabAcademy": "https://fabacademy.org/2022/labs/vigyanashram/students/kiran-wakchaure/index.html",
+    "fabAllIn": "https://www.notion.so/Kiran-Wakchaure-70e6514bfb1c44e6888efc3ab13291d1",
+    "youtube": "https://www.youtube.com/channel/UCcw1HPWx6xS787JmAa9g95A",
+    "slideshare": "https://www.slideshare.net/kiran_wakchaure",
+    "resume": "resume_9_3.pdf",
+    "whatsapp": "https://wa.me/+917588025393"
+  },
+  "contact": {
+    "emails": [
+      "directorproject@sanjivani.edu.in",
+      "wakchaurekiranmk@sanjivani.org.in",
+      "kiran.wakchaure@yahoo.com"
+    ],
+    "phone": "+91 7588025393",
+    "address": "Sanjivani University, Kopargaon, Dist. Ahilyanagar, Maharashtra, India"
+  },
+  "latestUpdates": [
+    {
+      "id": "upd-2026-solidworks",
+      "date": "December 2026",
+      "category": "Recognition",
+      "title": "Selected as SOLIDWORKS Academic Fellow",
+      "description": "Recognized in December 2026 for sustained contributions to CAD education, student certification mentorship (55+ CSWA/CSWP), and international design challenges.",
+      "link": "portfolio.html#recognitions",
+      "status": "Reported"
+    },
+    {
+      "id": "upd-2026-iitd",
+      "date": "5–11 December 2026",
+      "category": "Faculty Development",
+      "title": "Design as Problem Solving FDP at IIT Delhi & FruitFull Prototype",
+      "description": "Completed the IIT Delhi Makerspace FDP 2.0 programme and co-developed the 'FruitFull' fruit quality assessment prototype with Team Magenta.",
+      "link": "https://wakchaurekiran.github.io/iit-delhi-fdp2-docs/",
+      "status": "Verified Live Documentation"
+    },
+    {
+      "id": "upd-2026-technovexxa",
+      "date": "2026",
+      "category": "Student Success",
+      "title": "Team Technovexxa Wins 1st Rank at TiH Physical AI i-Hack (E-Summit'26, IIT Bombay)",
+      "description": "AI & DS students Om Kadam and Vedant Jagtap secured 1st Rank and ₹60,000 cash prize for their AI-Powered Interactive Learning System.",
+      "link": "research.html#student-success",
+      "status": "Reported"
+    },
+    {
+      "id": "upd-2026-ihfc",
+      "date": "June 2026",
+      "category": "Award",
+      "title": "Best Presentation Award – Lab to Market (IHFC IIT Delhi & U.S. Embassy)",
+      "description": "Honoured for translational research presentation and commercialization roadmap in the joint IHFC IIT Delhi and U.S. Embassy India programme.",
+      "link": "portfolio.html#recognitions",
+      "status": "Verified (LinkedIn)"
+    }
+  ]
+}

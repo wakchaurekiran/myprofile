@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research, Patents &amp; Student Success Stories | Dr. Kiran N. Wakchaure</title>
+    <meta name="description" content="Peer-reviewed publications, Google Scholar metrics, APA/BibTeX citation export, patents and registered designs, and student competition success stories mentored by Dr. Kiran Wakchaure.">
+    <link rel="canonical" href="https://wakchaurekiran.github.io/myprofile/research.html">
+    <link rel="shortcut icon" href="sanjivani_university_logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="container">
+                <ul class="breadcrumb" aria-label="Breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li>Research, Patents &amp; Student Success</li>
+                </ul>
+                <h1>Research Portfolio, Intellectual Property &amp; Student Success</h1>
+                <p>Peer-reviewed publications across Friction Stir Welding, Wire Arc Additive Manufacturing, Digital Twins &amp; IoT, registered designs &amp; patents, and mentored student victories.</p>
+            </div>
+        </section>
+
+        <!-- Research & Publications -->
+        <section class="section" id="publications">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Scholarly Output</span>
+                    <h2 class="section-title">Research Metrics &amp; Publications</h2>
+                    <p class="section-subtitle">All entries sourced from verified Google Scholar records (<code>DdO3ybQAAAAJ</code>) and CV DOI listings. No DOIs or impact factors are fabricated.</p>
+                </div>
+
+                <div id="scholar-stats" class="grid-4" style="margin-bottom:1.5rem;"></div>
+
+                <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-bottom:2rem;">
+                    <a class="btn btn-primary btn-sm" href="https://scholar.google.com/citations?hl=en&user=DdO3ybQAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar Profile</a>
+                    <a class="btn btn-outline btn-sm" href="https://orcid.org/0000-0002-4275-0681" target="_blank" rel="noopener"><i class="fas fa-id-badge"></i> ORCID Profile</a>
+                    <a class="btn btn-outline btn-sm" href="index.html#contacts"><i class="fas fa-handshake"></i> Research Collaboration Inquiry</a>
+                </div>
+
+                <div class="controls-bar">
+                    <div class="filter-pills" id="pub-type-filters">
+                        <button type="button" class="filter-pill active" data-type="all">All Types</button>
+                        <button type="button" class="filter-pill" data-type="Journal">Journals</button>
+                        <button type="button" class="filter-pill" data-type="Conference">Conferences</button>
+                        <button type="button" class="filter-pill" data-type="Book Chapter">Book Chapters</button>
+                    </div>
+                    <div class="search-wrap">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="text" id="pub-search" class="search-input" placeholder="Search title, author, or venue...">
+                    </div>
+                </div>
+
+                <div class="grid-2" style="margin-bottom:1.5rem;">
+                    <label>
+                        <span style="font-size:0.82rem;font-weight:600;color:var(--text-muted);">Filter by Research Domain</span>
+                        <select id="pub-domain" class="select-input">
+                            <option value="all">All Thematic Domains</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span style="font-size:0.82rem;font-weight:600;color:var(--text-muted);">Filter by Year</span>
+                        <select id="pub-year" class="select-input">
+                            <option value="all">All Years</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div id="pub-list" style="display:grid;gap:1.15rem;"></div>
+            </div>
+        </section>
+
+        <!-- Patents & Registered Designs -->
+        <section class="section section-alt" id="patents">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Intellectual Property</span>
+                    <h2 class="section-title">Patents &amp; Registered Industrial Designs</h2>
+                    <p class="section-subtitle">Strictly classified by legal status: Published/Examined Patent Applications vs. Registered Industrial Designs.</p>
+                </div>
+
+                <div class="controls-bar">
+                    <div class="filter-pills" id="ip-filters">
+                        <button type="button" class="filter-pill active" data-cat="all">All IP (6)</button>
+                        <button type="button" class="filter-pill" data-cat="Published / Examined Patent Application">Patent Applications (2)</button>
+                        <button type="button" class="filter-pill" data-cat="Registered Industrial Design">Registered Industrial Designs (4)</button>
+                    </div>
+                </div>
+
+                <div id="patents-grid" class="grid-2"></div>
+            </div>
+        </section>
+
+        <!-- Student Success Stories -->
+        <section class="section" id="student-success">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Mentorship &amp; Student Excellence</span>
+                    <h2 class="section-title">Student Success Stories</h2>
+                    <p class="section-subtitle">Searchable archive distinguishing Winner, Runner-Up, Finalist, Qualified, and Participation achievements.</p>
+                </div>
+
+                <div class="controls-bar">
+                    <div class="filter-pills" id="student-type-filters">
+                        <button type="button" class="filter-pill active" data-type="all">All Statuses</button>
+                        <button type="button" class="filter-pill" data-type="Winner">Winners</button>
+                        <button type="button" class="filter-pill" data-type="Runner-Up">Runner-Ups</button>
+                        <button type="button" class="filter-pill" data-type="Finalist">Finalists</button>
+                        <button type="button" class="filter-pill" data-type="Qualified">Qualified</button>
+                        <button type="button" class="filter-pill" data-type="Participation">Participation</button>
+                    </div>
+                    <div class="search-wrap">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="text" id="student-search" class="search-input" placeholder="Search team, student, project, or competition...">
+                    </div>
+                </div>
+
+                <div style="max-width:260px;margin-bottom:1.5rem;">
+                    <label>
+                        <span style="font-size:0.82rem;font-weight:600;color:var(--text-muted);">Filter by Year</span>
+                        <select id="student-year" class="select-input">
+                            <option value="all">All Years</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div id="students-grid" class="grid-2"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/site.js"></script>
+    <script src="js/research.js"></script>
+</body>
+
+</html>

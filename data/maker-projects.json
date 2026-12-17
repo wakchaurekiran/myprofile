@@ -1,0 +1,137 @@
+{
+  "lastVerified": "2026-12-17",
+  "projects": [
+    {
+      "id": "mk-fruitfull",
+      "title": "FruitFull – Fruit Quality Assessment Prototype",
+      "category": "IoT & Physical AI",
+      "status": "Experimental Prototype (IIT Delhi FDP 2.0, Dec 2026)",
+      "sourceUrl": "https://wakchaurekiran.github.io/iit-delhi-fdp2-docs/",
+      "image": "DT_1.png",
+      "limitations": "Developed during the 5–11 December 2026 IIT Delhi Makerspace FDP 2.0 sprint; requires extended multi-cultivar field calibration before commercial deployment.",
+      "story": {
+        "problem": "Smallholder farmers and local markets lack affordable, non-destructive tools to rapidly assess fruit quality and ripeness.",
+        "needs": "Portable, low-cost, intuitive sensing workflow yielding quick pass/grade feedback.",
+        "concept": "Team Magenta rapid-prototyped a multi-sensor/vision inspection rig during IIT Delhi FDP 2.0.",
+        "design": "Modular enclosure housing sensing optics, microcontroller interface, and sample placement stage.",
+        "cad": "3D-printed rapid housing designed for repeatable alignment.",
+        "electronics": "Microcontroller-interfaced sensing and data acquisition pipeline.",
+        "manufacturing": "Laser-cut and FDM 3D-printed rapid prototype assembly.",
+        "assembly": "Integrated mechanical stage with embedded readout.",
+        "testing": "Bench-validated during FDP 2.0 demonstration.",
+        "outcomes": "Published open documentation on GitHub Pages (Team Magenta, IIT Delhi FDP 2.0).",
+        "future": "Expand dataset calibration across seasonal fruits and integrate edge ML inference."
+      }
+    },
+    {
+      "id": "mk-fabacademy",
+      "title": "Fab Academy Digital Fabrication Portfolio & Final Project",
+      "category": "Digital Fabrication",
+      "status": "Completed Diploma (2022, Vigyan Ashram / MIT CBA)",
+      "sourceUrl": "https://fabacademy.org/2022/labs/vigyanashram/students/kiran-wakchaure/index.html",
+      "image": "Fab_Lab_logo.svg",
+      "limitations": "Academic rapid-prototyping iterations documented openly on Fab Academy archives.",
+      "story": {
+        "problem": "Master end-to-end digital fabrication from CAD and CNC to custom PCB production and embedded systems.",
+        "needs": "Weekly hands-on mastery across 20 MIT CBA rapid-prototyping modules.",
+        "concept": "Integrated electromechanical systems combining custom milled PCBs, sensors, and fabricated enclosures.",
+        "design": "Parametric 2D/3D designs tailored for laser cutting, CNC routing, and 3D printing.",
+        "cad": "SOLIDWORKS & Fusion 360 assemblies with press-fit and modular tolerances.",
+        "electronics": "Custom PCBs designed in EAGLE, CNC-milled, SMD-soldered, and programmed.",
+        "manufacturing": "3D printing, vinyl/laser cutting, molding & casting, and shopbot CNC.",
+        "assembly": "System integration of custom boards, actuators, and UI.",
+        "testing": "Full functional verification documented week-by-week online.",
+        "outcomes": "Graduated Fab Academy 2022 and now serves as Fab Lab Instructor.",
+        "future": "Scale Fab Academy workflows for rural makerspace education."
+      }
+    },
+    {
+      "id": "mk-mecanum",
+      "title": "4WD Omnidirectional Mecanum Wheel Mobile Platform",
+      "category": "Robotics",
+      "status": "Completed & Published",
+      "sourceUrl": "https://scholar.google.com/citations?hl=en&user=DdO3ybQAAAAJ&view_op=list_works&sortby=pubdate",
+      "image": "Professional - Mechanical Design.png",
+      "limitations": "Validated on smooth indoor floors; rough terrain introduces roller slip.",
+      "story": {
+        "problem": "Conventional wheeled vehicles struggle to maneuver laterally in tight industrial aisles and parking spaces.",
+        "needs": "Holonomic omnidirectional motion without complex steering linkages.",
+        "concept": "Four-wheel drive platform equipped with 45-degree perimeter rollers (Mecanum wheels).",
+        "design": "Kinematic modeling of wheel velocity vectors for forward, sideways, and zero-radius rotation.",
+        "cad": "3D CAD chassis and angled roller assembly.",
+        "electronics": "Independent 4-channel DC motor control.",
+        "manufacturing": "Machined/fabricated chassis and custom Mecanum roller hubs.",
+        "assembly": "Four symmetric drive modules mounted to rigid frame.",
+        "testing": "Experimental directional verification against analytical kinematics model.",
+        "outcomes": "Completed M.E.-era research project with published kinematics modelling paper.",
+        "future": "Add closed-loop encoder odometry and autonomous SLAM navigation."
+      }
+    },
+    {
+      "id": "mk-spherical",
+      "title": "Spherical Mobile Robot (Center-of-Gravity Relocation)",
+      "category": "Robotics",
+      "status": "Completed Academic Prototype (2008–2009)",
+      "sourceUrl": "",
+      "image": "Associate - Mechanical Design.png",
+      "limitations": "Proof-of-concept remote-controlled prototype; closed-loop speed control identified as future scope.",
+      "story": {
+        "problem": "Protect sensitive drive electronics inside an enclosed shell capable of rolling omni-environmentally.",
+        "needs": "Compact internal drive shifting center of gravity to propel an outer sphere.",
+        "concept": "Internal pendulum/mass drive rotating inside a spherical shell.",
+        "design": "Torque and center-of-gravity offset calculations.",
+        "cad": "3D CAD packaging inside spherical boundary.",
+        "electronics": "Dual 15 kgf DC motors powered by 12V 4.5Ah battery with remote actuation.",
+        "manufacturing": "Custom fabricated internal cradle and outer spherical shell.",
+        "assembly": "Coaxial shaft and drive transmission inside sphere.",
+        "testing": "Verified bidirectional rolling under remote control.",
+        "outcomes": "Foundational B.E. design-cum-fabrication robotics project.",
+        "future": "Incorporate PID speed control and IMU stabilization."
+      }
+    },
+    {
+      "id": "mk-prosthetic",
+      "title": "Low-Cost Myoelectric & Flex-Sensor Prosthetic Arm",
+      "category": "Biomedical & IoT",
+      "status": "Proof-of-Concept Completed & Published (IEEE ICCAKM 2023)",
+      "sourceUrl": "https://doi.org/10.1109/ICCAKM58659.2023.10449544",
+      "image": "ASSOCIATE - ADDITIVE MANUFACTURING.png",
+      "limitations": "Research proof-of-concept; requires clinical trials and medical regulatory certification for patient use.",
+      "story": {
+        "problem": "Commercial myoelectric prosthetics remain financially out of reach for rural upper-limb amputees.",
+        "needs": "Lightweight, affordable, 3D-printed prosthetic hand responsive to muscle/flex signals.",
+        "concept": "3D-printed anthropomorphic finger linkages driven by servo actuators and EMG/flex sensing.",
+        "design": "Ergonomic tendon-driven finger articulation.",
+        "cad": "Modular 3D-printable phalanges and palm housing.",
+        "electronics": "Arduino/microcontroller processing myoelectric/flex inputs to servo PWM.",
+        "manufacturing": "FDM 3D printed structural components.",
+        "assembly": "Tendon routing, servo bay, and sensor cuff integration.",
+        "testing": "Bench grasp validation; SPPU Pune Project Competition Runner-Up (2021).",
+        "outcomes": "Published in IEEE ICCAKM 2023 (Dubai) and recognized at SPPU competition.",
+        "future": "Add proportional grip force feedback and lightweight carbon-reinforced nylon printing."
+      }
+    },
+    {
+      "id": "mk-fdm-printer",
+      "title": "Custom 200×200×200 mm³ FDM 3D Printer & IoT/Covid Prototypes",
+      "category": "Digital Fabrication",
+      "status": "Completed Hardware Builds",
+      "sourceUrl": "",
+      "image": "design_thinker.jpg",
+      "limitations": "Bench/institution-built prototypes documented in resume_9_3.pdf.",
+      "story": {
+        "problem": "Provide accessible in-house rapid prototyping hardware alongside pandemic & posture healthcare prototypes.",
+        "needs": "Reliable cartesian 3D printing plus rapid-response IoT/medical hardware (Oxygen Concentrator 22 L/min 93% O₂, Posture Wearable, Patient Temp Monitor).",
+        "concept": "Open-architecture hardware builds leveraging off-the-shelf controllers and custom mechanical frames.",
+        "design": "Rigid cartesian kinematics for 200×200×200 mm³ build volume.",
+        "cad": "Custom brackets and extruder assemblies in SOLIDWORKS.",
+        "electronics": "Stepper drivers, heated bed control, ESP32/Arduino health sensors.",
+        "manufacturing": "3D-printed brackets, laser-cut panels, and machined parts.",
+        "assembly": "Full electromechanical calibration and firmware tuning.",
+        "testing": "Verified dimensional print accuracy and sensor telemetry.",
+        "outcomes": "11+ product developments documented including Covid-19 Oxygen Concentrator and Smart Barricade consultancy.",
+        "future": "Upgrade to multi-material and high-temp engineering polymer printing."
+      }
+    }
+  ]
+}

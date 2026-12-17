@@ -1,0 +1,36 @@
+{
+  "lastUpdated": "2026-12-17",
+  "reportingNote": "Metrics are strictly separated into Personal Research/Certifications, Mentoring Outcomes, and Institutional Ecosystem Initiatives. Collective participation metrics are not double-counted across categories.",
+  "personal": [
+    { "label": "Academic Experience", "value": "15+", "numeric": 15, "unit": "Years (Since 2011)", "period": "2011–2026", "verified": true },
+    { "label": "Scholar Publications", "value": "21", "numeric": 21, "unit": "Indexed Works", "period": "As of Dec 2026", "verified": true },
+    { "label": "Google Scholar Citations", "value": "198+", "numeric": 198, "unit": "Citations (h-index: 6)", "period": "As of Dec 2026", "verified": true },
+    { "label": "Patents & Registered Designs", "value": "6", "numeric": 6, "unit": "Filed / Registered / Issued", "period": "2018–2024", "verified": true },
+    { "label": "Global & MOOC Certifications", "value": "21+", "numeric": 21, "unit": "Verified Credentials", "period": "2017–2026", "verified": true }
+  ],
+  "mentoring": [
+    { "label": "SOLIDWORKS Certified Students", "value": "55+", "numeric": 55, "unit": "CSWA / CSWP Guided", "period": "2019–2026", "verified": true },
+    { "label": "Python Course Students (FOSSEE)", "value": "234", "numeric": 234, "unit": "Students Completed", "period": "Prior CV Record", "verified": true },
+    { "label": "FEA Using ANSYS Course", "value": "174", "numeric": 174, "unit": "Students Benefitted", "period": "Prior CV Record", "verified": true },
+    { "label": "Team Technovexxa Prize", "value": "₹60,000", "numeric": 60, "unit": "1st Rank, IIT Bombay E-Summit'26", "period": "2026", "verified": false, "note": "User-reported; photo/certificate archive pending" }
+  ],
+  "institutional": [
+    { "label": "SIH 2026 Internal Hackathon", "value": "445", "numeric": 445, "unit": "Teams (~2,600 Students)", "period": "2026", "verified": false, "note": "Subject to institutional report verification" },
+    { "label": "SIH 2026 Final Registrations", "value": "65", "numeric": 65, "unit": "Selected Institute Teams", "period": "2026", "verified": false, "note": "Subset of 445 internal teams (not double-counted)" },
+    { "label": "Smart Kopargaon Hackathon", "value": "~200", "numeric": 200, "unit": "Initial Participating Teams", "period": "2026", "verified": false, "note": "Subject to institutional report verification" },
+    { "label": "DIPEX 2026 Regional Exhibition", "value": "355", "numeric": 355, "unit": "Participating Teams", "period": "2026", "verified": false, "note": "Subject to institutional report verification" },
+    { "label": "Vishwakarma Awards 2026 Stage 3", "value": "16", "numeric": 16, "unit": "Qualified Teams", "period": "2026", "verified": false, "note": "Subject to institutional report verification" },
+    { "label": "Maker Bhavan Tinkerers' Lab Grant", "value": "₹38 L", "numeric": 38, "unit": "Sanctioned (5 Years)", "period": "2026–2031", "verified": false, "note": "Reported grant figure; sanction letter pending archive" },
+    { "label": "Tinkerers' Lab Consultancy", "value": "₹1.65 L", "numeric": 1.65, "unit": "Consultancy Revenue", "period": "As of 30 Nov 2026", "verified": false, "note": "Reported institutional figure; ledger summary pending" }
+  ],
+  "charts": {
+    "ecosystemTeams": {
+      "labels": ["SIH 2026 Internal", "DIPEX 2026 Regional", "Smart Kopargaon", "SIH 2026 Final Reg.", "Vishwakarma Stage 3"],
+      "values": [445, 355, 200, 65, 16]
+    },
+    "researchDomains": {
+      "labels": ["Friction Stir Welding", "Wire Arc Additive Mfg", "Digital Twins / AR / IoT", "Robotics & Prosthetics", "Optimization & Casting"],
+      "values": [7, 4, 4, 3, 3]
+    }
+  }
+}

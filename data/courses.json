@@ -1,0 +1,150 @@
+{
+  "hubTitle": "Dr. Kiran's Engineering Learning Hub",
+  "lastVerified": "2026-12-17",
+  "courses": [
+    {
+      "id": "course-kom",
+      "title": "Kinematics of Machines",
+      "category": "Mechanics & Design",
+      "status": "Interactive Web Platform Live",
+      "syllabus": ["Planar Mechanisms & Degrees of Freedom", "Velocity & Acceleration Analysis", "Instantaneous Centres & Klein's Construction", "Cams, Followers & Gear Trains"],
+      "outcomes": ["Analyze kinematic chains and synthesis of mechanisms using graphical and Python/web tools."],
+      "tools": ["KineLab Web Simulator", "Python", "SOLIDWORKS Motion"],
+      "books": ["S. S. Rattan – Theory of Machines", "R. S. Khurmi & J. K. Gupta"],
+      "resourceUrl": "https://wakchaurekiran.github.io/kinematics-of-machines/",
+      "resourceLabel": "Open KineLab Interactive Platform"
+    },
+    {
+      "id": "course-tom",
+      "title": "Theory of Machines",
+      "category": "Mechanics & Design",
+      "status": "Video Lectures Available",
+      "syllabus": ["Gears & Epicyclic Gear Trains", "Flywheels, Governors & Gyroscopes", "Static & Dynamic Balancing", "Mechanical Vibrations"],
+      "outcomes": ["Design power transmission trains and evaluate dynamic balancing of rotating/reciprocating machinery."],
+      "tools": ["YouTube Video Series", "MATLAB / Python"],
+      "books": ["S. S. Rattan – Theory of Machines", "J. J. Uicker, G. R. Pennock, J. E. Shigley"],
+      "resourceUrl": "https://www.youtube.com/watch?v=Xb5hwWOGFbQ&list=PLHljfG1nP4UlxN1gNlR-jq3d7IJKy3DK5&index=1",
+      "resourceLabel": "Watch YouTube Lecture Playlist"
+    },
+    {
+      "id": "course-am",
+      "title": "Additive Manufacturing",
+      "category": "Digital Manufacturing",
+      "status": "Notes & Slides Live",
+      "syllabus": ["AM Process Chain & STL/3MF Formats", "Vat Photopolymerization, FDM & Powder Bed Fusion", "Wire Arc Additive Manufacturing (WAAM)", "Post-Processing & Quality Inspection"],
+      "outcomes": ["Select suitable AM processes, slice parameters, and post-processing workflows for industrial prototypes."],
+      "tools": ["PrusaSlicer / Cura", "FDM & SLA Printers", "SOLIDWORKS"],
+      "books": ["Ian Gibson, David Rosen, Brent Stucker – Additive Manufacturing Technologies"],
+      "resourceUrl": "https://www.slideshare.net/kiran_wakchaure",
+      "resourceLabel": "View SlideShare Notes"
+    },
+    {
+      "id": "course-dfam",
+      "title": "Design for Additive Manufacturing (DfAM)",
+      "category": "Digital Manufacturing",
+      "status": "Presentation Live",
+      "syllabus": ["Part Consolidation & Topology Optimization", "Lattice Structures & Lightweighting", "Support Minimization & Overhang Rules", "DfAM Case Studies"],
+      "outcomes": ["Re-engineer conventional assemblies into printable, high-stiffness-to-weight additive parts."],
+      "tools": ["Fusion 360 Generative Design", "SOLIDWORKS", "nTopology / ANSYS"],
+      "books": ["Diegel, Nordin & Motte – A Practical Guide to Design for Additive Manufacturing"],
+      "resourceUrl": "https://www.slideshare.net/slideshows/design-for-additive-manufacturing-introduction/266717112",
+      "resourceLabel": "Open DfAM Introduction Deck"
+    },
+    {
+      "id": "course-dt",
+      "title": "Design Thinking",
+      "category": "Innovation & Maker",
+      "status": "Interactive Workbench Live",
+      "syllabus": ["Empathy Mapping & Persona Creation", "Problem Framing (POV & HMW)", "SCAMPER, Mind Mapping & 3-Box Ideation", "Rapid Prototyping, MIT App Inventor & Patent Basics"],
+      "outcomes": ["Apply human-centered design stages to build, test, and document functional prototypes."],
+      "tools": ["Interactive 5-Stage Workbench", "MIT App Inventor", "diagrams.net"],
+      "books": ["Tim Brown – Change by Design", "Tom & David Kelley – Creative Confidence", "Jeanne Liedtka – Designing for Growth"],
+      "resourceUrl": "Design_Thinking.HTML",
+      "resourceLabel": "Launch Interactive Course & Workbench"
+    },
+    {
+      "id": "course-makerspace",
+      "title": "Makerspace & Digital Fabrication",
+      "category": "Innovation & Maker",
+      "status": "Curriculum & Fab Docs Live",
+      "syllabus": ["Safety, 2D Laser Cutting & Vinyl Cutting", "3D Printing & Scanning", "Electronic Design & PCB Milling/Soldering", "Embedded Programming & Machine Building"],
+      "outcomes": ["Fabricate complete functional hardware systems combining mechanical enclosures and custom PCBs."],
+      "tools": ["EAGLE / KiCad", "Arduino / ESP32", "Laser Cutter & 3D Printers"],
+      "books": ["Fab Academy Documentation & MIT CBA Curricula"],
+      "resourceUrl": "https://fabacademy.org/2022/labs/vigyanashram/students/kiran-wakchaure/index.html",
+      "resourceLabel": "Explore Fab Academy Portfolio"
+    },
+    {
+      "id": "course-cadcam",
+      "title": "CAD / CAM",
+      "category": "Digital Manufacturing",
+      "status": "Structured Curriculum",
+      "syllabus": ["Parametric 3D Part & Assembly Modelling", "GD&T & Engineering Drawings", "2.5-Axis & 3-Axis CNC Milling/Turning Toolpaths", "Post-Processing & G-Code Verification"],
+      "outcomes": ["Create production-ready CAD models, CSWA/CSWP assemblies, and verified CNC toolpaths."],
+      "tools": ["SOLIDWORKS", "Fusion 360 CAM", "Mastercam / Creo"],
+      "books": ["Ibrahim Zeid – Mastering CAD/CAM", "PN Rao – CAD/CAM: Principles and Applications"],
+      "resourceUrl": "https://www.slideshare.net/kiran_wakchaure",
+      "resourceLabel": "View SlideShare Resources"
+    },
+    {
+      "id": "course-em",
+      "title": "Engineering Mechanics",
+      "category": "Mechanics & Design",
+      "status": "Notes Live",
+      "syllabus": ["Coplanar & Spatial Force Systems", "Equilibrium, Trusses & Friction", "Centroid, Moment of Inertia & Virtual Work", "Kinematics & Kinetics of Particles/Rigid Bodies"],
+      "outcomes": ["Formulate free-body diagrams and solve engineering equilibrium and dynamics problems."],
+      "tools": ["Analytical Numerical Practice", "SlideShare Decks"],
+      "books": ["F. P. Beer & E. R. Johnston – Vector Mechanics for Engineers", "S. S. Bhavikatti"],
+      "resourceUrl": "https://www.slideshare.net/kiran_wakchaure",
+      "resourceLabel": "View SlideShare Notes"
+    },
+    {
+      "id": "course-som",
+      "title": "Strength of Materials",
+      "category": "Mechanics & Design",
+      "status": "Notes Live",
+      "syllabus": ["Simple Stresses, Strains & Elastic Constants", "Shear Force & Bending Moment Diagrams", "Torsion of Shafts & Principal Stresses (Mohr's Circle)", "Columns, Struts & Deflection of Beams"],
+      "outcomes": ["Evaluate structural safety and sizing of mechanical components under combined loading."],
+      "tools": ["ANSYS Mechanical", "SlideShare Decks"],
+      "books": ["R. K. Bansal – Strength of Materials", "F. P. Beer, E. R. Johnston, J. T. DeWolf"],
+      "resourceUrl": "https://www.slideshare.net/kiran_wakchaure",
+      "resourceLabel": "View SlideShare Notes"
+    },
+    {
+      "id": "course-rm-ipr",
+      "title": "Research Methodology and IPR",
+      "category": "Research & Entrepreneurship",
+      "status": "Structured Curriculum",
+      "syllabus": ["Literature Review & Research Problem Formulation", "Design of Experiments (Taguchi, GRA, RSM)", "Technical Writing, Ethics & Citation Management", "Patents, Industrial Designs & Copyright Filing in India"],
+      "outcomes": ["Design rigorous experiments, draft peer-reviewed manuscripts, and prepare patent/design disclosures."],
+      "tools": ["Google Scholar / OpenAlex", "Minitab / Python", "IP India Portal"],
+      "books": ["C. R. Kothari – Research Methodology", "B. L. Wadehra – Law Relating to Intellectual Property"],
+      "resourceUrl": "research.html",
+      "resourceLabel": "Explore Research & IP Portfolio"
+    },
+    {
+      "id": "course-ent",
+      "title": "Entrepreneurship and Startup Development",
+      "category": "Research & Entrepreneurship",
+      "status": "Live COIL Platform",
+      "syllabus": ["Opportunity Discovery & Customer Validation", "Business Model Canvas & Lean Startup", "Minimum Viable Product (MVP) & Prototyping", "Pitching, Incubation & Funding Pathways"],
+      "outcomes": ["Translate technical prototypes into validated business models and venture pitches."],
+      "tools": ["COIL Entrepreneurship Platform", "Lean Canvas"],
+      "books": ["Eric Ries – The Lean Startup", "Alexander Osterwalder – Business Model Generation"],
+      "resourceUrl": "https://wakchaurekiran.github.io/coil-entrepreneurship-2026/",
+      "resourceLabel": "Open COIL Entrepreneurship Platform"
+    },
+    {
+      "id": "course-mfg",
+      "title": "Manufacturing Technology",
+      "category": "Digital Manufacturing",
+      "status": "Notes Live",
+      "syllabus": ["Metal Casting, Pattern Design & Defect Control", "Metal Forming & Sheet Metal Operations", "Welding Metallurgy & Solid-State Joining (FSW)", "Conventional & Unconventional Machining"],
+      "outcomes": ["Diagnose manufacturing defects and optimize process parameters for quality production."],
+      "tools": ["Workshop Bays", "FEA/CFD Casting Simulation", "SlideShare Decks"],
+      "books": ["P. N. Rao – Manufacturing Technology", "Kalpakjian & Schmid – Manufacturing Engineering and Technology"],
+      "resourceUrl": "https://www.slideshare.net/kiran_wakchaure",
+      "resourceLabel": "View SlideShare Notes"
+    }
+  ]
+}

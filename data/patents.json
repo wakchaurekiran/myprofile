@@ -1,0 +1,72 @@
+{
+  "lastVerified": "2026-12-17",
+  "classificationNote": "Entries are separated strictly by legal IP status as recorded on LinkedIn and resume_9_3.pdf: Published/Examined Patent Applications vs Registered Industrial Designs.",
+  "items": [
+    {
+      "id": "ip-2018-helmet",
+      "classification": "Published / Examined Patent Application",
+      "number": "201821022388",
+      "filedDate": "2018-06-29",
+      "statusDate": "2024-09-18",
+      "status": "Issued / Published (FER Issued; Listed Sep 2024)",
+      "title": "Helmet with Hands-Free Visor Control",
+      "inventors": "Dr. Kiran N. Wakchaure & Co-inventors",
+      "description": "Mechatronic helmet visor actuation mechanism allowing riders to open or close the visor hands-free for improved road safety."
+    },
+    {
+      "id": "ip-2018-latch",
+      "classification": "Published / Examined Patent Application",
+      "number": "Filed 29-06-2018",
+      "filedDate": "2018-06-29",
+      "statusDate": "2024-03-09",
+      "status": "FER Submitted",
+      "title": "Child Safety Door Latch Lock",
+      "inventors": "Dr. Kiran N. Wakchaure & Co-inventors",
+      "description": "Mechanical safety latch preventing accidental child access or pinch injuries on domestic doors."
+    },
+    {
+      "id": "ip-2024-wheel",
+      "classification": "Registered Industrial Design",
+      "number": "416642-001",
+      "filedDate": "2024",
+      "statusDate": "2024-05-13",
+      "status": "Registered Design",
+      "title": "Convertible Wheel to Climb the Stairs and Move on the Flat Terrain",
+      "inventors": "Dr. Kiran N. Wakchaure & Co-designers",
+      "description": "Reconfigurable wheel geometry transitioning smoothly between flat rolling and stair-climbing modes for assistive mobility and robotics."
+    },
+    {
+      "id": "ip-2024-fsw-fixture",
+      "classification": "Registered Industrial Design",
+      "number": "415578-001",
+      "filedDate": "2024",
+      "statusDate": "2024-05-02",
+      "status": "Registered Design",
+      "title": "Fixture for Underwater Friction Stir Welding",
+      "inventors": "Dr. Kiran N. Wakchaure & Co-designers",
+      "description": "Dedicated submerged clamping and thermal-management fixture supporting repeatable underwater FSW experiments on Aluminium and Magnesium alloys."
+    },
+    {
+      "id": "ip-2023-hydroponics",
+      "classification": "Registered Industrial Design",
+      "number": "387751-001",
+      "filedDate": "2023-06-06",
+      "statusDate": "2023-09-08",
+      "status": "Registered Design",
+      "title": "Hydroponics System Using Conveyor Belt",
+      "inventors": "Dr. Kiran N. Wakchaure",
+      "description": "Space-efficient conveyor-assisted hydroponic crop cultivation setup enabling uniform light and nutrient exposure."
+    },
+    {
+      "id": "ip-2023-wc-pan",
+      "classification": "Registered Industrial Design",
+      "number": "373280-001",
+      "filedDate": "2022-10-31",
+      "statusDate": "2023-01-13",
+      "status": "Registered Design",
+      "title": "Child-cum-Adult Multi-User Water Closet Pan",
+      "inventors": "Dr. Kiran N. Wakchaure & Co-designers",
+      "description": "Ergonomic, universal sanitary fixture designed for accessible multi-age community and school use."
+    }
+  ]
+}

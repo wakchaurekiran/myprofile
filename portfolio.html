@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maker Portfolio, Recognitions, Global &amp; Community Impact | Dr. Kiran N. Wakchaure</title>
+    <meta name="description" content="Engineering & maker hardware stories, SOLIDWORKS Academic Fellow & IIT Delhi FDP recognitions, Leaflet global engagement map, Unnat Bharat Abhiyan SDG impact, and Insights infrastructure.">
+    <link rel="canonical" href="https://wakchaurekiran.github.io/myprofile/portfolio.html">
+    <link rel="shortcut icon" href="sanjivani_university_logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="container">
+                <ul class="breadcrumb" aria-label="Breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li>Maker Portfolio, Recognitions, Global &amp; Community Impact</li>
+                </ul>
+                <h1>Engineering Portfolio, Recognitions &amp; Global Impact</h1>
+                <p>Structured hardware engineering stories, professional milestones, global academic interactions, rural community empowerment, and editorial insights.</p>
+            </div>
+        </section>
+
+        <!-- Engineering & Maker Portfolio -->
+        <section class="section" id="maker">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Hardware, Robotics &amp; Digital Fabrication</span>
+                    <h2 class="section-title">Engineering &amp; Maker Portfolio</h2>
+                    <p class="section-subtitle">Click any project to inspect its 11-stage engineering narrative from problem identification to validation and limitations.</p>
+                </div>
+
+                <div class="controls-bar">
+                    <div class="filter-pills" id="maker-filters">
+                        <button type="button" class="filter-pill active" data-cat="all">All Projects (6)</button>
+                        <button type="button" class="filter-pill" data-cat="IoT & Physical AI">IoT &amp; Physical AI</button>
+                        <button type="button" class="filter-pill" data-cat="Digital Fabrication">Digital Fabrication</button>
+                        <button type="button" class="filter-pill" data-cat="Robotics">Robotics</button>
+                        <button type="button" class="filter-pill" data-cat="Biomedical & IoT">Biomedical &amp; IoT</button>
+                    </div>
+                </div>
+
+                <div id="maker-grid" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- Honours, Recognitions & Certifications -->
+        <section class="section section-alt" id="recognitions">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Milestones &amp; Credentials</span>
+                    <h2 class="section-title">Honours, Recognitions &amp; Professional Development</h2>
+                    <p class="section-subtitle">Distinguishing individual awards, executive faculty development programmes, and verified global certifications.</p>
+                </div>
+
+                <h3 style="margin-bottom:0.85rem;color:var(--navy-900);">Awards &amp; Fellowships</h3>
+                <div id="awards-grid" class="grid-3" style="margin-bottom:2.5rem;"></div>
+
+                <h3 style="margin-bottom:0.85rem;color:var(--navy-900);">Faculty Development &amp; Executive Leadership Programmes</h3>
+                <div id="pd-timeline" class="timeline" style="margin-bottom:2.75rem;"></div>
+
+                <div class="controls-bar">
+                    <h3 style="color:var(--navy-900);">Verified Certifications Archive</h3>
+                    <div class="filter-pills" id="cert-cat-filters">
+                        <button type="button" class="filter-pill active" data-cat="all">All</button>
+                        <button type="button" class="filter-pill" data-cat="Leadership & Quality">Leadership &amp; Quality</button>
+                        <button type="button" class="filter-pill" data-cat="CAD & Manufacturing">CAD &amp; Manufacturing</button>
+                        <button type="button" class="filter-pill" data-cat="AI, IoT & Sustainability">AI, IoT &amp; Sustainability</button>
+                    </div>
+                </div>
+                <div id="certs-grid" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- Global Engagement -->
+        <section class="section" id="global">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">International Academic Interactions</span>
+                    <h2 class="section-title">Global Engagement</h2>
+                    <p class="section-subtitle">Interactive map of verified Fab Academy, COIL, academic workshop, conference, and CAD community engagements. Individual workshops and COIL teaching sessions are never overstated as formal university MoUs.</p>
+                </div>
+
+                <div id="global-map" style="margin-bottom:2rem;" aria-label="Global academic engagement map"></div>
+                <div id="global-list" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- Community Engagement -->
+        <section class="section section-alt" id="community">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Rural Transformation &amp; SDGs</span>
+                    <h2 class="section-title">Community Impact &amp; Unnat Bharat Abhiyan</h2>
+                    <p class="section-subtitle">Grassroots engineering, climate action mentoring, and rural STEM outreach mapped directly to relevant United Nations Sustainable Development Goals.</p>
+                </div>
+                <div id="community-grid" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- Insights & Blog Infrastructure -->
+        <section class="section" id="insights">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Editorial Infrastructure</span>
+                    <h2 class="section-title">Insights &amp; Professional Blog</h2>
+                    <p class="section-subtitle" id="insight-policy"></p>
+                </div>
+
+                <div id="insight-categories" class="filter-pills" style="margin-bottom:1.5rem;"></div>
+                <div id="insight-posts"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/site.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+
+</html>

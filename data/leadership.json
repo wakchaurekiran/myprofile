@@ -1,0 +1,243 @@
+{
+  "lastVerified": "2026-12-17",
+  "currentRoles": [
+    {
+      "id": "role-director-projects",
+      "title": "Director – Projects",
+      "organization": "Sanjivani University, Kopargaon",
+      "period": "May 2024 – Present",
+      "status": "Current",
+      "responsibilities": [
+        "Spearhead university-wide interdisciplinary project-based learning, laboratory modernization, and startup-oriented capstone ecosystems.",
+        "Coordinate institutional participation in national and international engineering competitions, grants, and industry-academia consultancy."
+      ],
+      "strategicObjectives": [
+        "Build hands-on prototyping facilities bridging Mechanical, AI/DS, Electronics, and Computing disciplines.",
+        "Increase student intellectual property filings, industry problem-solving, and competition readiness."
+      ],
+      "initiatives": [
+        "Maker Bhavan Foundation Tinkerers' Lab establishment and consultancy pipeline",
+        "Smart India Hackathon & Smart Kopargaon Hackathon institutional coordination",
+        "Industry-academia lab development proposals (Digital Engineering, EV, Drones)"
+      ],
+      "outcomes": [
+        "₹38 lakh sanctioned 5-year grant from Maker Bhavan Foundation (reported, pending grant letter link)",
+        "₹1.65 lakh Tinkerers' Lab consultancy as of 30 Nov 2026 (reported)",
+        "445 internal teams (~2,600 participants) mobilized for SIH 2026 (reported)"
+      ],
+      "evidence": "LinkedIn appointment record (May 2024 – Present); institutional reports pending public upload"
+    },
+    {
+      "id": "role-assoc-prof",
+      "title": "Associate Professor",
+      "organization": "Sanjivani University, Kopargaon",
+      "period": "December 2025 – Present",
+      "status": "Current",
+      "responsibilities": [
+        "Deliver UG/PG courses across Mechanical Engineering, Digital Manufacturing, Design Thinking, and Kinematics.",
+        "Supervise applied research in Friction Stir Welding, Wire Arc Additive Manufacturing, Digital Twins, and IoT systems."
+      ],
+      "strategicObjectives": [
+        "Integrate interactive web-based simulations and maker pedagogy into core engineering courses.",
+        "Publish high-impact peer-reviewed research with undergraduate and postgraduate co-authors."
+      ],
+      "initiatives": [
+        "Dr. Kiran's Engineering Learning Hub & KineLab interactive kinematics platform",
+        "Design Thinking & Idea Lab curriculum delivery",
+        "2025–2026 WAAM, Underwater FSW, and AR Digital Twin publications"
+      ],
+      "outcomes": [
+        "21 Google Scholar indexed publications with 198+ citations and h-index 6 (verified 2026-12-17)",
+        "55+ students guided to global SOLIDWORKS CSWA/CSWP certifications"
+      ],
+      "evidence": "LinkedIn profile & Google Scholar (DdO3ybQAAAAJ)"
+    },
+    {
+      "id": "role-iic-president",
+      "title": "President, Institution’s Innovation Council (IIC 8.0)",
+      "organization": "Sanjivani University",
+      "period": "Current",
+      "status": "Current",
+      "responsibilities": [
+        "Lead institutional innovation calendar activities aligned with Ministry of Education’s Innovation Cell (MIC) IIC 8.0 framework.",
+        "Coordinate Innovation Ambassador trainings, IPR awareness, ideation bootcamps, and hackathon pipelines."
+      ],
+      "strategicObjectives": [
+        "Foster a structured campus culture from problem discovery to prototype validation and IPR protection."
+      ],
+      "initiatives": [
+        "Beyond the Idea workshops, Smart India Hackathon internal rounds, Smart Kopargaon Hackathon",
+        "Innovation Ambassador capacity building"
+      ],
+      "outcomes": [
+        "65 teams finally registered for SIH 2026 out of 445 internal teams (reported)"
+      ],
+      "evidence": "MoE Innovation Ambassador credential (IA/Foundation/1067865); institutional IIC circular pending upload"
+    },
+    {
+      "id": "role-edc",
+      "title": "Entrepreneurship Development Cell (EDC) Coordinator",
+      "organization": "Sanjivani University",
+      "period": "Current",
+      "status": "Current",
+      "responsibilities": [
+        "Facilitate student entrepreneurship workshops, Lean Canvas mentoring, and early-stage venture discovery.",
+        "Connect student teams with national pre-incubation programmes such as IIT Madras GDC I-Incubate."
+      ],
+      "strategicObjectives": [
+        "Enable student project teams to evaluate market viability and customer discovery."
+      ],
+      "initiatives": [
+        "COIL Entrepreneurship Sessions (with UTAS–Shinas, Oman)",
+        "Student entrepreneurship workshops and startup mentoring"
+      ],
+      "outcomes": [
+        "Live COIL Entrepreneurship Programme platform deployed (wakchaurekiran.github.io/coil-entrepreneurship-2026)"
+      ],
+      "evidence": "Live COIL platform & NPTEL Entrepreneurship certification (NPTEL25DE07S649700313)"
+    },
+    {
+      "id": "role-tinkerers-lab",
+      "title": "Tinkerers’ Lab In-charge",
+      "organization": "Sanjivani University (Maker Bhavan Foundation)",
+      "period": "Inaugurated 9 February 2026 – Present",
+      "status": "Current",
+      "responsibilities": [
+        "Oversee day-to-day operations, equipment safety, student access, and industry consultancy projects at the Tinkerers’ Lab."
+      ],
+      "strategicObjectives": [
+        "Provide 24/7-style accessible rapid prototyping, electronics, and fabrication infrastructure for student innovators."
+      ],
+      "initiatives": [
+        "Tinkerers' Lab inauguration (9 Feb 2026) and Makerspace ICPAS competency tracking",
+        "Industry & community prototyping consultancy"
+      ],
+      "outcomes": [
+        "₹38 lakh Maker Bhavan Foundation 5-year grant; ₹1.65 lakh consultancy achieved as of 30 Nov 2026 (reported)"
+      ],
+      "evidence": "Institutional deployment record; lab photographs & grant order pending upload"
+    },
+    {
+      "id": "role-uba",
+      "title": "Unnat Bharat Abhiyan (UBA) Coordinator",
+      "organization": "Sanjivani University",
+      "period": "Current",
+      "status": "Current",
+      "responsibilities": [
+        "Coordinate rural technology immersion, village problem surveys, and community-centric student engineering solutions."
+      ],
+      "strategicObjectives": [
+        "Align student innovation projects with rural livelihood, water/agriculture, sanitation, and STEM school outreach needs."
+      ],
+      "initiatives": [
+        "Rural STEM outreach, grassroots agricultural and sanitation prototypes"
+      ],
+      "outcomes": [
+        "Rural-focused patents and prototypes (Agricultural Multi-Nozzle Sprayer, Hydroponics, Universal Sanitation Fixture)"
+      ],
+      "evidence": "UBA institutional appointment letter pending upload"
+    },
+    {
+      "id": "role-mtech-cse",
+      "title": "M.Tech. CSE Coordinator",
+      "organization": "Sanjivani University",
+      "period": "Current",
+      "status": "Current",
+      "responsibilities": [
+        "Coordinate postgraduate M.Tech. Computer Science & Engineering academic scheduling, project reviews, and interdisciplinary mentoring."
+      ],
+      "strategicObjectives": [
+        "Encourage cross-domain PG projects combining AI, Digital Twins, and industrial problem statements."
+      ],
+      "initiatives": [
+        "Interdisciplinary AI + Manufacturing research mentoring"
+      ],
+      "outcomes": [
+        "Cross-departmental publications in ANN image processing and AR Digital Twins (2025)"
+      ],
+      "evidence": "Institutional office order pending upload"
+    },
+    {
+      "id": "role-siesm-2026",
+      "title": "Conference Chair – SIESM 2026",
+      "organization": "Sanjivani University",
+      "period": "2026",
+      "status": "Current",
+      "responsibilities": [
+        "Lead programme committee coordination, track structuring, and scholarly review governance for SIESM 2026."
+      ],
+      "strategicObjectives": [
+        "Create a rigorous national/international forum for sustainable engineering, manufacturing, and management research."
+      ],
+      "initiatives": [
+        "SIESM 2026 technical tracks and peer-review organization"
+      ],
+      "outcomes": [
+        "Conference programme execution (brochure/proceedings link pending archive)"
+      ],
+      "evidence": "Conference brochure / link pending upload"
+    }
+  ],
+  "previousRoles": [
+    {
+      "id": "prev-fab-instructor",
+      "title": "Fab Lab Instructor",
+      "organization": "Fab Academy (Sanjivani Fab Lab)",
+      "period": "Jan 2024 – Nov 2026",
+      "description": "Guided makers in 3D CAD, digital fabrication, PCB design, embedded programming, and rapid prototyping."
+    },
+    {
+      "id": "prev-master-trainer",
+      "title": "Master Trainer – Maharashtra Youth for Climate Action",
+      "organization": "UNICEF & DTE, Government of Maharashtra",
+      "period": "Jun 2023 – Nov 2026",
+      "description": "Trained youth and educators on Sustainable Development Goals (SDGs) and climate-resilient community action."
+    },
+    {
+      "id": "prev-asst-san",
+      "title": "Assistant Professor",
+      "organization": "Sanjivani University, Kopargaon",
+      "period": "Apr 2024 – Dec 2025",
+      "description": "Taught Mechanical & Design Thinking courses and led product innovation initiatives prior to promotion to Associate Professor."
+    },
+    {
+      "id": "prev-asst-sres",
+      "title": "Assistant Professor",
+      "organization": "S.R.E.S. College of Engineering, Kopargaon",
+      "period": "Feb 2011 – May 2024 (13+ years)",
+      "description": "Taught Kinematics & Theory of Machines, Mechanics of Materials, Manufacturing Technology, and CAD/CAM; mentored e-Yantra, DRDO DRUSE, and SOLIDWORKS POTY winners; served as Academic Council Member (2019–2022)."
+    }
+  ],
+  "education": [
+    {
+      "period": "Feb – Jul 2024",
+      "degree": "Diploma in Fab All-In",
+      "institution": "The Fab Foundation",
+      "detail": "Inclusive, community-impact digital fabrication & social innovation programme (Pass)."
+    },
+    {
+      "period": "Jan – Jul 2022",
+      "degree": "Diploma in Fab Academy",
+      "institution": "Fab Academy (Vigyan Ashram Node / MIT Center for Bits and Atoms)",
+      "detail": "Intensive rapid prototyping programme directed by Prof. Neil Gershenfeld covering CAD, electronics, embedded systems, and machines."
+    },
+    {
+      "period": "Aug 2016 – Oct 2022",
+      "degree": "Ph.D. in Mechanical Engineering (Friction Stir Welding)",
+      "institution": "Savitribai Phule Pune University (SRES's COE Research Centre)",
+      "detail": "Thesis: Effect of Tool Geometries on Mechanical Properties of Submerged Friction Stir Welding of Aluminium Alloys."
+    },
+    {
+      "period": "2009 – 2011",
+      "degree": "M.E. in Mechanical Engineering (Design)",
+      "institution": "S.R.E.S.’s College of Engineering / Savitribai Phule Pune University",
+      "detail": "First Class (CGPA: 7.58)."
+    },
+    {
+      "period": "2005 – 2009",
+      "degree": "B.E. in Mechanical Engineering",
+      "institution": "P.V.G.’s College of Engineering and Technology, Pune (SPPU)",
+      "detail": "First Class (65.53%)."
+    }
+  ]
+}

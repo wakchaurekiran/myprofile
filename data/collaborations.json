@@ -1,0 +1,110 @@
+{
+  "lastVerified": "2026-12-17",
+  "globalEngagement": [
+    {
+      "id": "glob-kopargaon",
+      "name": "Sanjivani University, Kopargaon",
+      "country": "India",
+      "lat": 19.883,
+      "lng": 74.479,
+      "type": "Home Institution & Fab Lab / Tinkerers' Lab",
+      "detail": "Associate Professor, Director – Projects, IIC 8.0 President, Tinkerers' Lab In-charge."
+    },
+    {
+      "id": "glob-mit",
+      "name": "MIT Center for Bits and Atoms / Fab Foundation",
+      "country": "United States",
+      "lat": 42.360,
+      "lng": -71.094,
+      "type": "Global Maker Education Network",
+      "detail": "Fab Academy Graduate (2022), Fab All-In (2024), Fab Lab Instructor, SLUGME 2023 Best Design Award Winner."
+    },
+    {
+      "id": "glob-oman",
+      "name": "University of Technology and Applied Sciences (UTAS – Shinas)",
+      "country": "Oman",
+      "lat": 24.742,
+      "lng": 56.462,
+      "type": "COIL Entrepreneurship Academic Interaction",
+      "detail": "Collaborative Online International Learning (COIL) entrepreneurship sessions with UTAS–Shinas (academic teaching interaction)."
+    },
+    {
+      "id": "glob-curtin",
+      "name": "Curtin University Entrepreneurship Workshop",
+      "country": "Australia",
+      "lat": -32.006,
+      "lng": 115.894,
+      "type": "Academic Entrepreneurship Workshop Interaction",
+      "detail": "Entrepreneurship workshop engagement involving Curtin University (academic interaction, not presented as a formal institutional MoU)."
+    },
+    {
+      "id": "glob-france",
+      "name": "Dassault Systèmes / SOLIDWORKS Global Community",
+      "country": "France / Global",
+      "lat": 48.784,
+      "lng": 2.189,
+      "type": "Global CAD Community & Competitions",
+      "detail": "SOLIDWORKS Academic Fellow (Dec 2026), POTY 2020 & 2022 Awards, SLUGME 2023 Winner."
+    },
+    {
+      "id": "glob-dubai",
+      "name": "IEEE ICCAKM 2023 Conference (Dubai)",
+      "country": "United Arab Emirates",
+      "lat": 25.205,
+      "lng": 55.271,
+      "type": "International Research Dissemination",
+      "detail": "Presented 2 IEEE conference papers on Myoelectric Prosthetic Arm and AR Business Card (2023)."
+    },
+    {
+      "id": "glob-iitd",
+      "name": "IIT Delhi (FDP 2.0 & IHFC Lab to Market)",
+      "country": "India",
+      "lat": 28.545,
+      "lng": 77.193,
+      "type": "National Premier Institute Engagement",
+      "detail": "Design as Problem Solving FDP 2.0 (Dec 2026) and Best Presentation Award (IHFC & U.S. Embassy, Jun 2026)."
+    }
+  ],
+  "communityImpact": [
+    {
+      "id": "comm-uba",
+      "title": "Unnat Bharat Abhiyan (UBA) & Rural Technology Immersion",
+      "beneficiaries": "Surrounding rural communities & village stakeholders near Kopargaon / Sangamner",
+      "objective": "Identify grassroots agricultural, water, and sanitation challenges and co-design affordable engineering solutions.",
+      "outcomes": "Multi-nozzle agricultural sprayer (AAKRUTI Runner-Up), Hydroponics Conveyor Design (Patent 387751-001), Multi-user sanitation pan (Patent 373280-001), Wearable Animal-Conflict Mitigation IoT device (IEEE INDISCON 2025).",
+      "sdgs": ["SDG 2: Zero Hunger", "SDG 6: Clean Water & Sanitation", "SDG 9: Industry, Innovation & Infrastructure"]
+    },
+    {
+      "id": "comm-climate",
+      "title": "Maharashtra Youth for Climate Action (UNICEF – DTE Govt. of Maharashtra)",
+      "beneficiaries": "College youth, student Green Clubs & educators across Maharashtra",
+      "objective": "Train students and faculty mentors as climate action leaders integrating sustainability into campus projects.",
+      "outcomes": "Served as Master Trainer (2023–2026) and Green Club Mentor; integrated circular economy and PET waste in concrete research.",
+      "sdgs": ["SDG 12: Responsible Consumption", "SDG 13: Climate Action"]
+    },
+    {
+      "id": "comm-stem",
+      "title": "Rural STEM, Maker Outreach & Inclusive Fab All-In",
+      "beneficiaries": "School students, rural youth, and first-generation engineering learners",
+      "objective": "Democratize 3D printing, Python programming, robotics, and design thinking beyond metropolitan centres.",
+      "outcomes": "234 students trained in FOSSEE Python, 174 in FEA, 55+ certified in SOLIDWORKS, Fab All-In inclusive community projects, and KBP Polytechnic workshops.",
+      "sdgs": ["SDG 4: Quality Education", "SDG 10: Reduced Inequalities"]
+    }
+  ],
+  "insights": {
+    "editorialPolicy": "Articles appear here only after explicit review and approval by Dr. Kiran Wakchaure. No AI-generated posts are published automatically under his name.",
+    "categories": [
+      "Academic Leadership",
+      "Engineering Education",
+      "Additive Manufacturing",
+      "Physical AI and Robotics",
+      "Maker Education",
+      "Design Thinking",
+      "Entrepreneurship",
+      "Rural Innovation",
+      "Digital Engineering",
+      "Emerging Technologies"
+    ],
+    "posts": []
+  }
+}

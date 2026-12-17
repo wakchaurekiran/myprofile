@@ -3,342 +3,242 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Design Thinking Course | Dr. Kiran Wakchaure</title>
+    <title>Design Thinking Interactive Course | Dr. Kiran N. Wakchaure</title>
+    <meta name="description" content="Hands-on Design Thinking course portal with introductory lectures, 17 experiments, and an interactive 5-stage browser workbench (Empathy, Define, Ideate, Prototype, Test).">
+    <link rel="canonical" href="https://wakchaurekiran.github.io/myprofile/Design_Thinking.HTML">
+    <link rel="shortcut icon" href="sanjivani_university_logo.png" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="sanjivani_university_logo.png" type="image/png">
 </head>
 
 <body>
-    <header>
-        <div class="user">
-            <img src="knw_1.png" alt="Dr. Kiran Wakchaure">
-            <h1 class="name">Dr. Kiran Wakchaure</h1>
-            <p class="post">Associate Professor &amp; Director – Projects<br>Sanjivani University</p>
-            <div class="uni-logo-pill">
-                <img src="sanjivani_university_logo.png" alt="Sanjivani University Logo">
-            </div>
-            <br>
-            <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-pressed="false">
-                <i class="fas fa-moon"></i> Dark Mode
-            </button>
-        </div>
+    <div id="site-header"></div>
 
-        <nav class="navbar" aria-label="Course and Portfolio Navigation">
-            <ul>
-                <li><a href="index.html#home"><i class="fas fa-home"></i> Portfolio Home</a></li>
-                <li><a href="index.html#about"><i class="fas fa-user"></i> About Dr. Kiran</a></li>
-                <li><a href="index.html#projects"><i class="fas fa-book-open"></i> My Notes</a></li>
-                <li><a href="Design_Thinking.HTML" class="active"><i class="fas fa-lightbulb"></i> Design Thinking Course</a></li>
-                <li><a href="#introduction"><i class="fas fa-play-circle"></i> Course Intro</a></li>
-                <li><a href="#syllabus"><i class="fas fa-list-alt"></i> Syllabus &amp; Labs</a></li>
-                <li><a href="#dt-workbench"><i class="fas fa-tools"></i> Interactive Workbench</a></li>
-                <li><a href="#instructor"><i class="fas fa-chalkboard-teacher"></i> Faculty</a></li>
-                <li><a href="#grading"><i class="fas fa-award"></i> Grading</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <div id="menu" class="fas fa-bars" aria-label="Toggle Menu" role="button" tabindex="0"></div>
-
-    <main class="page-section">
-        <h1 class="heading">Design Thinking <span>Course</span></h1>
-        <p class="sub-lead">Hands-on human-centered innovation lab guided by Dr. Kiran Wakchaure &amp; Team, Sanjivani University.</p>
-
-        <div class="dt-subnav" aria-label="Jump to Design Thinking Stages">
-            <a href="#introduction">Introduction</a>
-            <a href="#dt-workbench" data-jump-stage="empathy">1. Empathy</a>
-            <a href="#dt-workbench" data-jump-stage="define">2. Define</a>
-            <a href="#dt-workbench" data-jump-stage="ideate">3. Ideate</a>
-            <a href="#dt-workbench" data-jump-stage="prototype">4. Prototype</a>
-            <a href="#dt-workbench" data-jump-stage="test">5. Test</a>
-            <a href="#syllabus">Experiments</a>
-            <a href="#instructor">Faculty</a>
-            <a href="#grading">Grading</a>
-        </div>
-
-        <!-- Introduction Section -->
-        <section class="dt-card" id="introduction">
-            <h2><i class="fas fa-compass"></i> Introduction to Design Thinking</h2>
-            <p>Watch the introductory sessions to understand the five stages of human-centered problem solving and creative confidence:</p>
-
-            <div class="video-grid">
-                <div class="video-frame">
-                    <iframe src="https://www.youtube.com/embed/_r0VX-aU_T8?si=bPPPGyZBzz-36xGD" title="Design Thinking Introduction Video 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-frame">
-                    <iframe src="https://www.youtube.com/embed/IefL8Fe2054?si=lL-ubtvdiG5_zdBc" title="Design Thinking Introduction Video 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-            </div>
-
-            <h3>Course Objectives</h3>
-            <ul>
-                <li>1. Introduce students to the principles of Design Thinking and the importance of challenging existing patterns for innovative problem-solving.</li>
-                <li>2. Foster teamwork, positive thinking, and self-reflection through interactive and creative activities.</li>
-                <li>3. Develop students' ability to visualize long-term goals, create user personas, and map user journeys for better understanding of user needs.</li>
-                <li>4. Equip students with practical skills in ideation methods, mobile application design, and patent application processes.</li>
-            </ul>
-
-            <h3>Course Outcomes</h3>
-            <ul>
-                <li><strong>CO1:</strong> Demonstrate an understanding of Design Thinking principles and the ability to identify and break existing patterns to develop innovative solutions.</li>
-                <li><strong>CO2:</strong> Exhibit improved teamwork, positivity, and self-awareness through participation in interactive activities.</li>
-                <li><strong>CO3:</strong> Create detailed user personas, empathy maps, and journey maps to inform design decisions and improve user experiences.</li>
-                <li><strong>CO4:</strong> Apply ideation techniques, design mobile applications using MIT App Inventor, and understand the process of designing and applying for patents.</li>
-                <li><strong>CO5:</strong> Propose prototype solutions using appropriate tools.</li>
-            </ul>
-
-            <h3>Reference Books</h3>
-            <ul>
-                <li><strong>[T1]</strong> Brown, Tim, <em>"Change by Design: How Design Thinking Creates New Alternatives for Business and Society,"</em> 1st edition, Harper Business.</li>
-                <li><strong>[T2]</strong> Liedtka, Jeanne, and Tim Ogilvie, <em>"Designing for Growth: A Design Thinking Tool Kit for Managers,"</em> 1st edition, Columbia Business School Publishing.</li>
-                <li><strong>[T3]</strong> Kelley, Tom, and David Kelley, <em>"Creative Confidence: Unleashing the Creative Potential Within Us All,"</em> 1st edition, Crown Business.</li>
-                <li><strong>[R1]</strong> Martin, Roger L., <em>"The Design of Business: Why Design Thinking is the Next Competitive Advantage,"</em> 1st edition, Harvard Business Review Press.</li>
-            </ul>
-
-            <h3>Visual Frameworks (Click to Enlarge)</h3>
-            <div class="dt-gallery">
-                <img src="DT_1.png" alt="Design Thinking Process Framework">
-                <img src="design_def.jpg" alt="Definition of Design Thinking">
-                <img src="design_thinker.jpg" alt="Traits of a Design Thinker">
-                <img src="DT_2.jpg" alt="Design Thinking Stages Overview">
+    <main id="main-content">
+        <section class="page-banner">
+            <div class="container">
+                <ul class="breadcrumb" aria-label="Breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="learning-hub.html">Engineering Learning Hub</a></li>
+                    <li>Design Thinking Course</li>
+                </ul>
+                <h1>Design Thinking &amp; Idea Lab Course</h1>
+                <p>Human-centered innovation lab guided by Dr. Kiran N. Wakchaure &amp; Team, Sanjivani University.</p>
             </div>
         </section>
 
-        <!-- Interactive 5-Stage Workbench -->
-        <section class="dt-card" id="dt-workbench">
-            <h2><i class="fas fa-flask"></i> Interactive 5-Stage Design Thinking Workbench</h2>
-            <p style="margin-bottom:1.8rem;">Practice every stage interactively right in your browser—notes and ideas save automatically in local storage.</p>
-
-            <div class="stage-tabs" role="tablist">
-                <button type="button" class="stage-tab active" data-stage="empathy">1. Empathy</button>
-                <button type="button" class="stage-tab" data-stage="define">2. Define</button>
-                <button type="button" class="stage-tab" data-stage="ideate">3. Ideate</button>
-                <button type="button" class="stage-tab" data-stage="prototype">4. Prototype</button>
-                <button type="button" class="stage-tab" data-stage="test">5. Test</button>
-            </div>
-
-            <!-- 1. Empathy -->
-            <div class="stage-panel active" id="panel-empathy">
-                <h3>Empathy Map Builder</h3>
-                <p>Tools: Contextual Study, Primary Research, Mind Mapping &amp; Brainstorming (<a href="https://app.diagrams.net/" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600;">diagrams.net</a>). Add sticky notes to map your user:</p>
-
-                <div class="tool-input-row">
-                    <select id="empathy-quad-select" class="tool-input" style="max-width:20rem;">
-                        <option value="says">User Says</option>
-                        <option value="thinks">User Thinks</option>
-                        <option value="does">User Does</option>
-                        <option value="feels">User Feels</option>
-                    </select>
-                    <input type="text" id="empathy-note-input" class="tool-input" placeholder="Add an observation about your user...">
-                    <button type="button" id="add-empathy-btn" class="btn btn-sm"><i class="fas fa-plus"></i> Add Sticky</button>
-                </div>
-
-                <div class="empathy-grid">
-                    <div class="empathy-quadrant">
-                        <h4><i class="fas fa-comment"></i> Says</h4>
-                        <div class="sticky-list" id="empathy-says"></div>
-                    </div>
-                    <div class="empathy-quadrant">
-                        <h4><i class="fas fa-brain"></i> Thinks</h4>
-                        <div class="sticky-list" id="empathy-thinks"></div>
-                    </div>
-                    <div class="empathy-quadrant">
-                        <h4><i class="fas fa-running"></i> Does</h4>
-                        <div class="sticky-list" id="empathy-does"></div>
-                    </div>
-                    <div class="empathy-quadrant">
-                        <h4><i class="fas fa-heart"></i> Feels</h4>
-                        <div class="sticky-list" id="empathy-feels"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Define -->
-            <div class="stage-panel" id="panel-define">
-                <h3>Point-of-View &amp; "How Might We" Problem Statement Builder</h3>
-                <p>Synthesize your empathy findings into a clear, actionable problem statement:</p>
-                <div class="tool-input-row">
-                    <input type="text" id="def-user" class="tool-input" placeholder="Target User (e.g., First-year engineering students)">
-                    <input type="text" id="def-need" class="tool-input" placeholder="User Need (e.g., rapid feedback on 3D prototypes)">
-                    <input type="text" id="def-insight" class="tool-input" placeholder="Key Insight (e.g., lab time is limited before demos)">
-                </div>
-                <div style="margin-top:1.2rem;">
-                    <button type="button" id="generate-define-btn" class="btn btn-sm"><i class="fas fa-magic"></i> Generate Problem Statement</button>
-                </div>
-                <div class="generated-output" id="define-output">
-                    Fill in the fields above and click <strong>Generate Problem Statement</strong> to create your POV and HMW prompts.
-                </div>
-            </div>
-
-            <!-- 3. Ideate -->
-            <div class="stage-panel" id="panel-ideate">
-                <h3>SCAMPER Brainstorming &amp; Peer Idea Board</h3>
-                <p>Pick a SCAMPER lens, post ideas, and upvote the strongest concepts:</p>
-                <div class="tool-input-row">
-                    <select id="scamper-select" class="tool-input" style="max-width:26rem;">
-                        <option value="S">Substitute (S)</option>
-                        <option value="C">Combine (C)</option>
-                        <option value="A">Adapt (A)</option>
-                        <option value="M">Modify (M)</option>
-                        <option value="P">Put to Another Use (P)</option>
-                        <option value="E">Eliminate (E)</option>
-                        <option value="R">Reverse (R)</option>
-                    </select>
-                    <input type="text" id="idea-input" class="tool-input" placeholder="Write a bold idea...">
-                    <button type="button" id="add-idea-btn" class="btn btn-sm"><i class="fas fa-lightbulb"></i> Post Idea</button>
-                </div>
-                <div class="generated-output" id="scamper-hint" style="margin-top:1rem;">
-                    Substitute: What material, component, or step can be replaced with something simpler or greener?
-                </div>
-                <div id="ideas-list" style="margin-top:1.4rem;"></div>
-            </div>
-
-            <!-- 4. Prototype -->
-            <div class="stage-panel" id="panel-prototype">
-                <h3>Rapid Prototype Sketchpad</h3>
-                <p>Sketch a wireframe, mechanism concept, or user flow below and download it as PNG for your lab journal:</p>
-                <div class="tool-input-row" style="align-items:center;">
-                    <label for="pen-color" style="font-size:1.45rem;font-weight:600;">Pen Color:</label>
-                    <input type="color" id="pen-color" value="#4418e6" style="width:4.5rem;height:3.6rem;cursor:pointer;border-radius:0.6rem;">
-                    <button type="button" id="clear-canvas-btn" class="btn btn-outline btn-sm"><i class="fas fa-eraser"></i> Clear Canvas</button>
-                    <button type="button" id="save-canvas-btn" class="btn btn-sm"><i class="fas fa-download"></i> Download Sketch</button>
-                </div>
-                <div class="sketchpad-wrap">
-                    <canvas id="dt-canvas" width="720" height="300"></canvas>
-                </div>
-            </div>
-
-            <!-- 5. Test -->
-            <div class="stage-panel" id="panel-test">
-                <h3>Concept Check Quiz</h3>
-                <p style="margin-bottom:1.4rem;">Test your understanding of Design Thinking principles and tools:</p>
-                <div id="dt-quiz"></div>
-                <p id="quiz-score" style="font-size:1.7rem;font-weight:700;color:var(--primary);margin-top:1rem;"></p>
-            </div>
-        </section>
-
-        <!-- Syllabus Section -->
-        <section class="dt-card" id="syllabus">
-            <h2><i class="fas fa-book"></i> Course Syllabus &amp; Lab Experiments</h2>
-            <p>Core modules covered in the Design Thinking process:</p>
-            <ul>
-                <li>Introduction to Design Thinking</li>
-                <li>Empathy and User Research</li>
-                <li>Defining the Problem</li>
-                <li>Ideation Techniques</li>
-                <li>Prototyping Methods</li>
-                <li>Testing and Iteration</li>
-            </ul>
-
-            <h3>List of Experiments</h3>
-            <div class="projects-search-wrap" style="margin: 1rem 0 1.8rem 0;">
-                <i class="fas fa-search"></i>
-                <input type="text" id="exp-search" placeholder="Filter experiments (e.g., Persona, SCAMPER, Patent, MIT App)...">
-            </div>
-            <ul id="experiments-list">
-                <li><strong>1. Break the Pattern Activity:</strong> Introduction to Design Thinking and challenging conventional assumptions.</li>
-                <li><strong>2. Persona Identification:</strong> Creating personas of end-users to understand their needs, goals, and pain points.</li>
-                <li><strong>3. Empathy Map:</strong> Mapping out what users say, think, feel, and do to gain deeper insights.</li>
-                <li><strong>4. Affinity Mapping:</strong> Organizing and categorizing insights collected during empathy into meaningful patterns.</li>
-                <li><strong>5. Pattern &amp; Antipattern Identification:</strong> Defining problems by recognizing common challenges and behaviors.</li>
-                <li><strong>6. Theory of Prioritization (Impact of AI):</strong> Prioritizing problems and features based on impact and AI applicability.</li>
-                <li><strong>7. Impact Prioritization Matrix:</strong> Focusing on high-value areas for prototype development.</li>
-                <li><strong>8. 4-Year Vision Poster:</strong> Visualizing personal and career goals aligned with creative problem solving.</li>
-                <li><strong>9. Brainstorming:</strong> Generating high volumes of ideas without premature judgment or criticism.</li>
-                <li><strong>10. Be Positive Activity:</strong> Writing 20 positive words impacting your mindset and teamwork.</li>
-                <li><strong>11. Ideation Methods (Mind Map, SCAMPER, SIT):</strong> Structured creativity frameworks to explore novel alternatives.</li>
-                <li><strong>12. Brainstorming &amp; 3-Box Method:</strong> Facilitating ideation sessions and sorting short-, medium-, and long-term solutions.</li>
-                <li><strong>13. Mobile App Prototype (MIT App Inventor):</strong> Designing and testing an interactive mobile application prototype.</li>
-                <li><strong>14. User Journey Map:</strong> Mapping touchpoints to evaluate how the solution fits into the user's daily workflow.</li>
-                <li><strong>15. Design Patent Application:</strong> Structuring claims, drawings, and novelty documentation to protect innovative designs.</li>
-                <li><strong>16. Toss the Goal (Balloon Activity):</strong> Team collaboration exercise symbolizing launch and implementation.</li>
-                <li><strong>17. Design an Autobiography:</strong> Reflecting on how designed solutions align with real user journeys and goals.</li>
-            </ul>
-        </section>
-
-        <!-- Instructor Section -->
-        <section class="dt-card" id="instructor">
-            <h2><i class="fas fa-chalkboard-teacher"></i> Instructor &amp; Supporting Faculty</h2>
-            <div class="faculty-grid">
-                <div class="faculty-card">
-                    <img src="Kiran.jpg" alt="Dr. Kiran Wakchaure">
-                    <div>
-                        <p><strong>Lead Instructor:</strong> Dr. Kiran Wakchaure</p>
-                        <p><strong>Email:</strong> <a href="mailto:directorproject@sanjivani.edu.in" style="color:var(--primary);">directorproject@sanjivani.edu.in</a></p>
-                        <p>Associate Professor &amp; Director of Projects with extensive experience in Design Thinking, Product Development, SOLIDWORKS, and Fab Academy mentoring.</p>
+        <section class="section">
+            <div class="container">
+                <div class="controls-bar">
+                    <div class="filter-pills">
+                        <a class="filter-pill" href="#introduction">Introduction</a>
+                        <a class="filter-pill" href="#dt-workbench" data-jump-stage="empathy">1. Empathy</a>
+                        <a class="filter-pill" href="#dt-workbench" data-jump-stage="define">2. Define</a>
+                        <a class="filter-pill" href="#dt-workbench" data-jump-stage="ideate">3. Ideate</a>
+                        <a class="filter-pill" href="#dt-workbench" data-jump-stage="prototype">4. Prototype</a>
+                        <a class="filter-pill" href="#dt-workbench" data-jump-stage="test">5. Test</a>
+                        <a class="filter-pill" href="#syllabus">Experiments</a>
+                        <a class="filter-pill" href="#instructor">Faculty</a>
+                        <a class="filter-pill" href="#grading">Grading</a>
                     </div>
                 </div>
 
-                <div class="faculty-card">
-                    <div class="faculty-avatar" aria-hidden="true">TG</div>
-                    <div>
-                        <p><strong>Supporting Faculty:</strong> Dr. Tanay Ghosh</p>
-                        <p><strong>Email:</strong> <a href="mailto:tanayghoshset@sanjivani.edu.in" style="color:var(--primary);">tanayghoshset@sanjivani.edu.in</a></p>
-                        <p>Specializes in user research with over 10 years of experience guiding design teams to develop user-centered products.</p>
-                    </div>
-                </div>
+                <!-- Introduction -->
+                <article class="card card-accent-top" id="introduction" style="margin-bottom:2rem;">
+                    <h2><i class="fas fa-compass" aria-hidden="true"></i> Introduction to Design Thinking</h2>
+                    <p style="margin-top:0.4rem;">Explore the five stages of human-centered problem solving and creative confidence:</p>
 
-                <div class="faculty-card">
-                    <div class="faculty-avatar" aria-hidden="true">CP</div>
-                    <div>
-                        <p><strong>Supporting Faculty:</strong> Miss Chanda Pathak</p>
-                        <p><strong>Email:</strong> <a href="mailto:chandapathakset@sanjivani.edu.in" style="color:var(--primary);">chandapathakset@sanjivani.edu.in</a></p>
-                        <p>Assisting students with hands-on prototyping, workshops, and Idea Lab experiments throughout the course.</p>
+                    <div class="video-grid">
+                        <div class="video-frame">
+                            <iframe src="https://www.youtube.com/embed/_r0VX-aU_T8?si=bPPPGyZBzz-36xGD" title="Design Thinking Introduction Video 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-frame">
+                            <iframe src="https://www.youtube.com/embed/IefL8Fe2054?si=lL-ubtvdiG5_zdBc" title="Design Thinking Introduction Video 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
                     </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Grading Section -->
-        <section class="dt-card" id="grading">
-            <h2><i class="fas fa-chart-pie"></i> Grading Criteria</h2>
-            <p>Course evaluation breakdown:</p>
-            <div class="grading-grid">
-                <div class="grade-pill">
-                    <div class="pct">20%</div>
-                    <h4>Participation</h4>
-                    <p>Discussions and interactive workshop sessions</p>
-                </div>
-                <div class="grade-pill">
-                    <div class="pct">40%</div>
-                    <h4>Assignments</h4>
-                    <p>Weekly lab experiments based on course modules</p>
-                </div>
-                <div class="grade-pill">
-                    <div class="pct">30%</div>
-                    <h4>Project Work</h4>
-                    <p>Final prototype covering all 5 Design Thinking stages</p>
-                </div>
-                <div class="grade-pill">
-                    <div class="pct">10%</div>
-                    <h4>Final Quiz</h4>
-                    <p>Assessment of core concepts and methodologies</p>
+                    <div class="grid-2">
+                        <div>
+                            <h3>Course Objectives</h3>
+                            <ul style="padding-left:1.25rem;margin-top:0.4rem;">
+                                <li>Introduce Design Thinking principles and breaking conventional patterns.</li>
+                                <li>Foster teamwork, positive thinking, and self-reflection through creative activities.</li>
+                                <li>Build user personas, empathy maps, and user journey maps.</li>
+                                <li>Equip students with ideation methods, MIT App Inventor prototyping, and patent fundamentals.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Course Outcomes &amp; Reference Books</h3>
+                            <ul style="padding-left:1.25rem;margin-top:0.4rem;">
+                                <li><strong>CO1–CO5:</strong> Pattern breaking, teamwork, personas/empathy maps, ideation + MIT App Inventor + patent drafting, and functional prototyping.</li>
+                                <li><strong>Books:</strong> Tim Brown (<em>Change by Design</em>), Liedtka &amp; Ogilvie (<em>Designing for Growth</em>), Kelley &amp; Kelley (<em>Creative Confidence</em>), Roger Martin (<em>The Design of Business</em>).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top:1.5rem;">Visual Frameworks (Click to Enlarge)</h3>
+                    <div class="dt-gallery">
+                        <img src="DT_1.png" alt="Design Thinking Process Framework" loading="lazy">
+                        <img src="design_def.jpg" alt="Definition of Design Thinking" loading="lazy">
+                        <img src="design_thinker.jpg" alt="Traits of a Design Thinker" loading="lazy">
+                        <img src="DT_2.jpg" alt="Design Thinking Stages Overview" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- Interactive 5-Stage Workbench -->
+                <article class="card card-gold-top" id="dt-workbench" style="margin-bottom:2rem;">
+                    <h2><i class="fas fa-flask" aria-hidden="true"></i> Interactive 5-Stage Design Thinking Workbench</h2>
+                    <p style="margin:0.4rem 0 1rem 0;">Practice each stage directly in your browser—notes and ideas save locally in <code>localStorage</code>.</p>
+
+                    <div class="stage-tabs" role="tablist">
+                        <button type="button" class="stage-tab active" data-stage="empathy">1. Empathy</button>
+                        <button type="button" class="stage-tab" data-stage="define">2. Define</button>
+                        <button type="button" class="stage-tab" data-stage="ideate">3. Ideate</button>
+                        <button type="button" class="stage-tab" data-stage="prototype">4. Prototype</button>
+                        <button type="button" class="stage-tab" data-stage="test">5. Test</button>
+                    </div>
+
+                    <div class="stage-panel active" id="panel-empathy">
+                        <h3>Empathy Map Builder</h3>
+                        <p>Tools: Contextual Study, Primary Research, Mind Mapping (<a href="https://app.diagrams.net/" target="_blank" rel="noopener">diagrams.net</a>). Add sticky notes:</p>
+                        <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.75rem;">
+                            <select id="empathy-quad-select" class="select-input" style="max-width:160px;">
+                                <option value="says">User Says</option>
+                                <option value="thinks">User Thinks</option>
+                                <option value="does">User Does</option>
+                                <option value="feels">User Feels</option>
+                            </select>
+                            <input type="text" id="empathy-note-input" class="form-input" style="flex:1 1 220px;" placeholder="Add an observation about your user...">
+                            <button type="button" id="add-empathy-btn" class="btn btn-primary btn-sm">Add Sticky</button>
+                        </div>
+                        <div class="empathy-grid">
+                            <div class="empathy-quadrant"><h4>Says</h4><div class="sticky-list" id="empathy-says"></div></div>
+                            <div class="empathy-quadrant"><h4>Thinks</h4><div class="sticky-list" id="empathy-thinks"></div></div>
+                            <div class="empathy-quadrant"><h4>Does</h4><div class="sticky-list" id="empathy-does"></div></div>
+                            <div class="empathy-quadrant"><h4>Feels</h4><div class="sticky-list" id="empathy-feels"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="stage-panel" id="panel-define">
+                        <h3>Point-of-View &amp; &ldquo;How Might We&rdquo; Builder</h3>
+                        <div class="grid-3" style="margin-top:0.75rem;">
+                            <input type="text" id="def-user" class="form-input" placeholder="Target User (e.g., First-year students)">
+                            <input type="text" id="def-need" class="form-input" placeholder="User Need (e.g., rapid prototype feedback)">
+                            <input type="text" id="def-insight" class="form-input" placeholder="Key Insight (e.g., lab time is limited)">
+                        </div>
+                        <button type="button" id="generate-define-btn" class="btn btn-primary btn-sm" style="margin-top:0.85rem;">Generate Problem Statement</button>
+                        <div id="define-output" class="quote-box" style="margin-top:1rem;margin-bottom:0;">
+                            Fill in the fields above and click <strong>Generate Problem Statement</strong>.
+                        </div>
+                    </div>
+
+                    <div class="stage-panel" id="panel-ideate">
+                        <h3>SCAMPER Brainstorming &amp; Idea Board</h3>
+                        <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.75rem;">
+                            <select id="scamper-select" class="select-input" style="max-width:210px;">
+                                <option value="S">Substitute (S)</option>
+                                <option value="C">Combine (C)</option>
+                                <option value="A">Adapt (A)</option>
+                                <option value="M">Modify (M)</option>
+                                <option value="P">Put to Another Use (P)</option>
+                                <option value="E">Eliminate (E)</option>
+                                <option value="R">Reverse (R)</option>
+                            </select>
+                            <input type="text" id="idea-input" class="form-input" style="flex:1 1 220px;" placeholder="Write a bold idea...">
+                            <button type="button" id="add-idea-btn" class="btn btn-primary btn-sm">Post Idea</button>
+                        </div>
+                        <div id="scamper-hint" class="quote-box" style="margin-top:0.85rem;margin-bottom:0;">
+                            Substitute: What material, component, or step can be replaced with something simpler or greener?
+                        </div>
+                        <div id="ideas-list" style="margin-top:0.75rem;"></div>
+                    </div>
+
+                    <div class="stage-panel" id="panel-prototype">
+                        <h3>Rapid Prototype Sketchpad</h3>
+                        <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;margin:0.75rem 0;">
+                            <label for="pen-color" style="font-size:0.88rem;font-weight:600;">Pen Color:</label>
+                            <input type="color" id="pen-color" value="#0f2347">
+                            <button type="button" id="clear-canvas-btn" class="btn btn-outline btn-sm">Clear Canvas</button>
+                            <button type="button" id="save-canvas-btn" class="btn btn-primary btn-sm">Download PNG</button>
+                        </div>
+                        <canvas id="dt-canvas" width="720" height="280"></canvas>
+                    </div>
+
+                    <div class="stage-panel" id="panel-test">
+                        <h3>Concept Check Quiz</h3>
+                        <div id="dt-quiz" style="margin-top:0.75rem;"></div>
+                        <p id="quiz-score" style="font-weight:700;color:var(--teal-700);"></p>
+                    </div>
+                </article>
+
+                <!-- Syllabus & 17 Experiments -->
+                <article class="card" id="syllabus" style="margin-bottom:2rem;">
+                    <h2><i class="fas fa-book" aria-hidden="true"></i> Syllabus &amp; 17 Lab Experiments</h2>
+                    <div class="search-wrap" style="margin:0.85rem 0 1rem 0;">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="text" id="exp-search" class="search-input" placeholder="Filter experiments (e.g., Persona, SCAMPER, Patent, MIT App)...">
+                    </div>
+                    <ul id="experiments-list" style="padding-left:1.25rem;display:grid;gap:0.45rem;">
+                        <li><strong>1. Break the Pattern Activity:</strong> Introduction to Design Thinking and challenging assumptions.</li>
+                        <li><strong>2. Persona Identification:</strong> Creating end-user personas to understand needs, goals, and pain points.</li>
+                        <li><strong>3. Empathy Map:</strong> Mapping what users say, think, feel, and do.</li>
+                        <li><strong>4. Affinity Mapping:</strong> Categorizing empathy insights into meaningful patterns.</li>
+                        <li><strong>5. Pattern &amp; Antipattern Identification:</strong> Recognizing recurring challenges and behaviors.</li>
+                        <li><strong>6. Theory of Prioritization (Impact of AI):</strong> Prioritizing problems based on impact and AI applicability.</li>
+                        <li><strong>7. Impact Prioritization Matrix:</strong> Focusing on high-value prototype targets.</li>
+                        <li><strong>8. 4-Year Vision Poster:</strong> Visualizing long-term engineering and personal goals.</li>
+                        <li><strong>9. Brainstorming:</strong> High-volume divergent ideation without premature criticism.</li>
+                        <li><strong>10. Be Positive Activity:</strong> Writing 20 positive words impacting mindset and teamwork.</li>
+                        <li><strong>11. Ideation Methods (Mind Map, SCAMPER, SIT):</strong> Structured creativity frameworks.</li>
+                        <li><strong>12. Brainstorming &amp; 3-Box Method:</strong> Organizing short-, medium-, and long-term solutions.</li>
+                        <li><strong>13. Mobile App Prototype (MIT App Inventor):</strong> Building and testing a functional app prototype.</li>
+                        <li><strong>14. User Journey Map:</strong> Evaluating touchpoints across the user&rsquo;s daily workflow.</li>
+                        <li><strong>15. Design Patent Application:</strong> Preparing novelty documentation, views, and filings.</li>
+                        <li><strong>16. Toss the Goal (Balloon Activity):</strong> Team collaboration symbolizing launch and iteration.</li>
+                        <li><strong>17. Design an Autobiography:</strong> Aligning designed solutions with real user journeys.</li>
+                    </ul>
+                </article>
+
+                <!-- Faculty & Grading -->
+                <div class="grid-2">
+                    <article class="card" id="instructor">
+                        <h2><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> Faculty Team</h2>
+                        <div style="display:grid;gap:1rem;margin-top:1rem;">
+                            <div style="display:flex;gap:0.9rem;align-items:center;">
+                                <img src="Kiran.jpg" alt="Dr. Kiran Wakchaure" loading="lazy" style="width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--teal-600);">
+                                <div>
+                                    <strong>Dr. Kiran Wakchaure</strong> (Lead Instructor)<br>
+                                    <a href="mailto:directorproject@sanjivani.edu.in">directorproject@sanjivani.edu.in</a>
+                                </div>
+                            </div>
+                            <div>
+                                <strong>Dr. Tanay Ghosh</strong> &mdash; Supporting Faculty (User Research) &bull; <a href="mailto:tanayghoshset@sanjivani.edu.in">tanayghoshset@sanjivani.edu.in</a>
+                            </div>
+                            <div>
+                                <strong>Miss Chanda Pathak</strong> &mdash; Supporting Faculty (Hands-on Labs) &bull; <a href="mailto:chandapathakset@sanjivani.edu.in">chandapathakset@sanjivani.edu.in</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" id="grading">
+                        <h2><i class="fas fa-chart-pie" aria-hidden="true"></i> Grading Criteria</h2>
+                        <div class="grid-2" style="margin-top:1rem;">
+                            <div class="metric-card"><div class="metric-value">20%</div><div class="metric-label">Participation</div><div class="metric-meta">Discussions &amp; workshops</div></div>
+                            <div class="metric-card"><div class="metric-value">40%</div><div class="metric-label">Assignments</div><div class="metric-meta">Weekly lab experiments</div></div>
+                            <div class="metric-card"><div class="metric-value">30%</div><div class="metric-label">Project Work</div><div class="metric-meta">5-stage prototype</div></div>
+                            <div class="metric-card"><div class="metric-value">10%</div><div class="metric-label">Final Quiz</div><div class="metric-meta">Core concepts check</div></div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
     </main>
 
-    <a href="#introduction" class="top" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
-    </a>
+    <div id="site-footer"></div>
 
-    <footer class="credits">
-        Copyright &copy; <span id="current-year">2026</span> <span>Dr. Kiran Wakchaure</span> | All Rights Reserved.
-    </footer>
-
-    <!-- Shared Modal -->
-    <div id="site-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <div class="modal-card">
-            <button type="button" id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
-            <h2 id="modal-title" style="color:var(--primary);font-size:2.2rem;margin-bottom:1.4rem;"></h2>
-            <div id="modal-body"></div>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
+    <script src="js/site.js"></script>
+    <script src="js/design-thinking.js"></script>
 </body>
 
 </html>
