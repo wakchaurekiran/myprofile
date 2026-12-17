@@ -47,19 +47,19 @@
             memEl.innerHTML = (cred.professionalMemberships || []).map(cardHtml).join('');
         }
 
-        document.querySelectorAll('.view-cert-btn').forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                const src = btn.dataset.src;
-                const alt = btn.dataset.alt || btn.dataset.title;
-                const title = btn.dataset.title || 'Certificate';
-                window.PortfolioApp.openModal(
-                    title,
-                    '<figure style="text-align:center;">' +
-                    '<img src="' + e(src) + '" alt="' + e(alt) + '" style="max-width:100%;max-height:72vh;border-radius:0.5rem;border:1px solid var(--border-light);">' +
-                    '<figcaption style="margin-top:0.65rem;font-size:0.84rem;color:var(--text-muted);">' + e(alt) + '</figcaption>' +
-                    '</figure>'
-                );
-            });
+        document.addEventListener('click', function (ev) {
+            const btn = ev.target.closest('.view-cert-btn');
+            if (!btn) return;
+            const src = btn.dataset.src;
+            const alt = btn.dataset.alt || btn.dataset.title;
+            const title = btn.dataset.title || 'Certificate';
+            window.PortfolioApp.openModal(
+                title,
+                '<figure style="text-align:center;">' +
+                '<img src="' + e(src) + '" alt="' + e(alt) + '" style="max-width:100%;max-height:72vh;border-radius:0.5rem;border:1px solid var(--border-light);">' +
+                '<figcaption style="margin-top:0.65rem;font-size:0.84rem;color:var(--text-muted);">' + e(alt) + '</figcaption>' +
+                '</figure>'
+            );
         });
     }
 
@@ -174,7 +174,11 @@
                         '<div class="meta-row"><span class="badge">' + e(c.date) + '</span><span class="badge badge-neutral">' + e(c.category) + '</span></div>' +
                         '<h3>' + e(c.title) + '</h3>' +
                         '<p>' + e(c.issuer) + '</p>' +
-                        '<p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.35rem;">ID: ' + e(c.credentialId) + '</p>' +
+                        (c.details ? '<p style="font-size:0.83rem;color:var(--text-secondary);margin-top:0.35rem;">' + e(c.details) + '</p>' : '') +
+                        '<p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.35rem;">' + e(c.credentialId) + '</p>' +
+                        (c.certificateImage
+                            ? '<div style="margin-top:0.8rem;"><button type="button" class="btn btn-outline btn-sm view-cert-btn" data-src="' + e(c.certificateImage) + '" data-alt="' + e(c.certificateAlt || c.title) + '" data-title="' + e(c.title) + '"><i class="fas fa-eye" aria-hidden="true"></i> View Certificate</button></div>'
+                            : '') +
                         '</article>';
                 }).join('');
             }
